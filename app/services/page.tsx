@@ -534,27 +534,27 @@ export default function Services() {
           />
         </div>
 
-        <div className="relative mx-auto max-w-[1400px] px-5 sm:px-10 flex flex-col md:flex-row md:items-end justify-between gap-10">
+        <div className="relative mx-auto max-w-[1400px] px-5 sm:px-10 flex flex-col lg:flex-row lg:items-end justify-between gap-10">
           <div>
             <p className="label text-brass tracking-[0.3em]">The Craft</p>
             <h1 className="mt-4 font-display text-[clamp(2.6rem,7vw,5.5rem)] leading-[0.92] tracking-tight text-espresso">
-              The house signatures.
+              Hair &amp; beauty salon
               <br />
-              <span className="italic text-espresso/45">Done properly.</span>
+              <span className="italic text-espresso/60">in Juhu.</span>
             </h1>
-            <p className="mt-5 text-espresso/55 max-w-lg leading-relaxed">
-              Hair, nails, beauty, and the signature rituals Ivory Atelier is known for.
+            <p className="mt-5 text-espresso/55 max-w-xl leading-relaxed">
+              Discover Ivory Atelier, a unisex salon in JVPD Scheme, Juhu. Explore haircuts for women and men, hair colour, balayage, nails, facials and head spa rituals, with personalised care in an unhurried setting.
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 shrink-0 mt-8 md:mt-0">
+          <div className="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-start gap-6 shrink-0 mt-2 lg:mt-0">
             <a
               href="https://dingg.app/booking/ivory-atelier-juhu"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-3 bg-espresso text-ivory px-7 py-4 hover:bg-ink transition-colors duration-300"
             >
-              <span className="font-display text-lg italic">Book consultation</span>
+              <span className="font-display text-lg italic">Book an appointment</span>
             </a>
             <a
               href="/ivory%20atelier%20menu.pdf"
@@ -565,6 +565,27 @@ export default function Services() {
               <span className="label tracking-[0.15em] text-xs">View full catalogue (PDF)</span>
               <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Plan your salon visit" className="mx-auto max-w-[1400px] px-5 sm:px-10 pb-12">
+        <div className="grid gap-6 border-y border-espresso/15 py-8 md:grid-cols-3">
+          <div>
+            <h2 className="font-display text-2xl text-espresso">Haircuts, colour &amp; styling</h2>
+            <p className="mt-3 text-espresso/75 leading-relaxed">Cuts for women and men, blow-dries, root touch-ups, global colour, highlights and balayage. Start with a consultation about your hair and the look you want.</p>
+          </div>
+          <div>
+            <h2 className="font-display text-2xl text-espresso">Nails, beauty &amp; head spa</h2>
+            <p className="mt-3 text-espresso/75 leading-relaxed">Manicures, pedicures, gel extensions, nail art and facials, alongside Japanese Head Spa and Korean scalp treatments. Browse the menu to find your next ritual.</p>
+          </div>
+          <div>
+            <h2 className="font-display text-2xl text-espresso">Visit Ivory Atelier in Juhu</h2>
+            <p className="mt-3 text-espresso/75 leading-relaxed">Plot Number 35, Rameshwar, 10th Gulmohar Cross Road, JVPD Scheme, Juhu, Mumbai 400049.</p>
+            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-espresso underline underline-offset-4">
+              <a href="tel:+919920631414" className="hover:text-brass">Call +91 99206 31414</a>
+              <a href="/contact" className="hover:text-brass">Get directions</a>
+            </div>
           </div>
         </div>
       </section>
