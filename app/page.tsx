@@ -70,16 +70,14 @@ export default function Home() {
               <span className="italic text-brass">Where Juhu comes to be beautiful.</span>
             </h1>
             <p className="mt-6 md:mt-8 max-w-xl text-base leading-relaxed text-espresso/75 sm:text-xl animate-fade-up [animation-delay:400ms]">
-              Ivory Atelier is Juhu's unhurried house for hair, nails and beauty - practised as
-              craft, received as guests. Under one calm roof, with a café at its
-              heart.
+              Your unisex hair and beauty salon in JVPD Scheme, Juhu. Discover haircuts for women and men, hair colour and balayage, nails, facials and head spa rituals, all with the unhurried care of Ivory Atelier.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start w-full sm:w-auto gap-6 lg:gap-6 animate-fade-up [animation-delay:600ms]">
               <a
                 href="https://dingg.app/booking/ivory-atelier-juhu"
                 className="group/btn relative inline-flex w-full sm:w-auto justify-center items-center gap-4 md:gap-6 rounded-none bg-espresso px-8 py-5 text-ivory transition-all duration-500 hover:bg-ink hover:text-brass shadow-lg hover:shadow-[0_10px_30px_-10px_rgba(168,138,86,0.2)] border border-transparent hover:border-brass/30"
               >
-                <span className="font-display text-xl italic tracking-wide">Book a consultation</span>
+                <span className="font-display text-xl italic tracking-wide">Book an appointment</span>
                 <span className="relative z-10 transition-transform duration-500 group-hover/btn:translate-x-2 text-brass">
                   →
                 </span>
@@ -88,8 +86,13 @@ export default function Home() {
                 href="/services"
                 className="label border-b border-espresso/30 pb-1.5 text-espresso/70 transition-colors hover:border-brass hover:text-brass tracking-[0.25em]"
               >
-                View the craft
+                Explore salon services
               </Link>
+            </div>
+
+            <div className="mt-6 flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-sm text-espresso/80">
+              <a href="tel:+919920631414" className="underline underline-offset-4 hover:text-brass">Call +91 99206 31414</a>
+              <Link href="/contact" className="underline underline-offset-4 hover:text-brass">Find us in JVPD, Juhu</Link>
             </div>
 
             <dl className="mt-10 md:mt-16 hidden lg:grid max-w-md grid-cols-3 gap-4 md:gap-6 border-t border-espresso/15 pt-6 md:pt-8 animate-fade-up [animation-delay:800ms]">
