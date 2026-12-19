@@ -1,0 +1,156 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import { notFound } from "next/navigation";
+import { guides, origin } from "../guides";
+
+type Props = { params: Promise<{ slug: string }> };
+export const dynamicParams = false;
+export const generateStaticParams = () => guides.map(({ slug }) => ({ slug }));
+
+async function guide({ params }: Props) {
+  const { slug } = await params;
+  return guides.find((g) => g.slug === slug) ?? notFound();
+}
+
+export async function generateMetadata(props: Props): Promise<Metadata> {
+  const g = await guide(props);
+  const title = g.title + " | Ivory Atelier";
+  const url = origin + "/services/" + g.slug;
+  const description = g.intro;
+  const images = [origin + g.image];
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: { title, description, url, images, type: "website" },
+    twitter: { card: "summary_large_image", title, description, images },
+  };
+}
+
+export default async function ServiceGuide(props: Props) {
+  const g = await guide(props);
+  const chat =
+    "https://wa.me/919920631414?text=" +
+    encodeURIComponent(
+      "Hello Ivory Atelier, could you confirm pricing and availability for " + g.title + "?",
+    );
+  const provider = {
+    "@type": "BeautySalon",
+    "@id": origin + "/#salon",
+    name: "Ivory Atelier",
+    url: origin,
+    telephone: "+919920631414",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Ground Floor, Plot 35, Rameshwar, 10th Road, JVPD Scheme, Juhu",
+      addressLocality: "Mumbai",
+      addressRegion: "Maharashtra",
+      postalCode: "400049",
+      addressCountry: "IN",
+    },
+  };
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: g.title,
+    description: g.intro,
+    url: origin + "/services/" + g.slug,
+    image: origin + g.image,
+    provider,
+  };
+  return (
+    <article className="mx-auto max-w-6xl px-6 pb-28 pt-28 sm:px-10 sm:pt-36 text-espresso">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
+      />
+      <div className="grid items-center gap-9 md:grid-cols-2 md:gap-16">
+        <div>
+          <a className="label underline underline-offset-4" href="/services">
+            All services
+          </a>
+          <h1 className="mt-7 text-5xl leading-none tracking-tight lg:text-7xl">{g.title}</h1>
+          <p className="mt-6 max-w-lg text-lg leading-relaxed">{g.intro}</p>
+          <div className="mt-7 flex flex-wrap items-center gap-5">
+            <a
+              className="rounded-full bg-espresso px-6 py-3 text-white"
+              href={g.options.length ? "https://dingg.app/booking/ivory-atelier-juhu" : chat}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {g.options.length ? "Book an appointment" : "Ask about Kérastase"}
+            </a>
+            {g.options.length > 0 && (
+              <a
+                className="underline underline-offset-4"
+                href={chat}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Enquire on WhatsApp
+              </a>
+            )}
+          </div>
+        </div>
+        <div className="relative aspect-[5/3] overflow-hidden rounded-t-full md:aspect-[5/6]">
+          <Image
+            src={g.image}
+            alt=""
+            fill
+            priority
+            sizes="(min-width: 768px) 500px, 94vw"
+            className="object-cover"
+          />
+        </div>
+      </div>
+      <div className="mt-12 grid gap-10 border-y border-espresso/20 py-12 md:grid-cols-2 md:gap-16">
+        <section>
+          <h2 className="mb-5 text-4xl">
+            {g.options.length ? "Services and prices" : "Planning your ritual"}
+          </h2>
+          {g.options.length ? (
+            <dl className="divide-y divide-espresso/15">
+              {g.options.map(([label, price]) => (
+                <div key={label} className="flex justify-between gap-4 py-3">
+                  <dt>{label}</dt>
+                  <dd className="whitespace-nowrap font-medium">{price}</dd>
+                </div>
+              ))}
+            </dl>
+          ) : (
+            <p className="leading-7">
+              Ask the salon to confirm the current Kérastase rituals, duration and price before you
+              reserve a time. Let us know if you would like to include styling afterwards.
+            </p>
+          )}
+        </section>
+        <section>
+          <h2 className="mb-5 text-4xl">{g.question}</h2>
+          <p className="leading-7">{g.advice}</p>
+        </section>
+      </div>
+      <section className="mt-12">
+        <h2 className="text-4xl">Visit Ivory Atelier</h2>
+        <p className="mt-4">{provider.address.streetAddress}, Mumbai 400049</p>
+        <p className="mt-2">Daily from 10 am to 9 pm</p>
+        <div className="mt-4 flex flex-wrap gap-6 underline underline-offset-4">
+          <a href="tel:+919920631414">Call +91 99206 31414</a>
+          <a href="/contact">Map and directions</a>
+        </div>
+      </section>
+      <nav aria-label="Related services" className="mt-12 flex flex-wrap gap-6">
+        {guides
+          .filter((x) => g.related.includes(x.slug))
+          .map((x) => (
+            <a
+              key={x.slug}
+              href={"/services/" + x.slug}
+              className="border-b border-espresso/40 pb-1"
+            >
+              {x.title} →
+            </a>
+          ))}
+      </nav>
+    </article>
+  );
+}

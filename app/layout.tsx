@@ -1,3 +1,4 @@
+import { origin } from "./services/guides";
 import type { Metadata } from "next";
 import "../src/styles.css";
 import { Nav } from "../src/components/site/Nav";
@@ -7,6 +8,7 @@ import { Suspense } from "react";
 import { Loader } from "../src/components/site/Loader";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(origin),
   title: "Ivory Atelier - A quieter kind of beautiful.",
   description: "Ivory Atelier is Mumbai's unhurried house for hair, nails and beauty.",
   openGraph: {
@@ -15,16 +17,14 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
+        url: "/images/homepage-2.jpeg",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Ivory Atelier - A quieter kind of beautiful.",
-    images: ["/og-image.jpg"],
+    images: ["/images/homepage-2.jpeg"],
   },
 };
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo, useRef, useEffect } from "react";
+import { guides } from "./guides";
 import Image from "next/image";
 import serviceHair from "@/assets/service-hair.jpg";
 import serviceNails from "@/assets/service-nails.jpg";
@@ -23,27 +24,27 @@ interface Service {
 
 const ALL_SERVICES: Service[] = [
   // ── New Services from Board ──
-  { name: "Hair Cutting & Styling", category: "Hair", subcategory: "Cuts & Styling", img: "/services/hair cutting and styling.jpeg" },
-  { name: "Hair Color", category: "Hair", subcategory: "Colour", img: "/services/hair color.jpeg" },
-  { name: "Korean Hair Treatment", category: "Hair", subcategory: "Treatments", img: "/services/korean hair treatment.jpeg" },
+  { name: "Hair Cutting & Styling", category: "Hair", subcategory: "Cuts & Styling", img: "/Services/hair cutting and styling.jpeg" },
+  { name: "Hair Color", category: "Hair", subcategory: "Colour", img: "/Services/hair color.jpeg" },
+  { name: "Korean Hair Treatment", category: "Hair", subcategory: "Treatments", img: "/Services/korean hair treatment.jpeg" },
   { name: "Japanese Head Spa", category: "Hair", subcategory: "Head Spa" },
   { name: "Korean Glass Hair", category: "Hair", subcategory: "Treatments" },
-  { name: "Manicure & Pedicure", category: "Nails", subcategory: "Manicure", img: "/services/manicure.jpeg" },
-  { name: "Gel Extensions", category: "Nails", subcategory: "Nail Extensions", img: "/services/gel extensions.jpeg" },
+  { name: "Manicure & Pedicure", category: "Nails", subcategory: "Manicure", img: "/Services/manicure.jpeg" },
+  { name: "Gel Extensions", category: "Nails", subcategory: "Nail Extensions", img: "/Services/gel extensions.jpeg" },
   { name: "Nail Art", category: "Nails", subcategory: "Gel Polish" },
-  { name: "Builder Gel", category: "Nails", subcategory: "Nail Extensions", img: "/services/builder gel.png" },
-  { name: "Shellac", category: "Nails", subcategory: "Gel Polish", img: "/services/nails.jpeg" },
-  { name: "HydraFacial", category: "Skin Care", subcategory: "Facials", img: "/services/hydrafacial.png" },
+  { name: "Builder Gel", category: "Nails", subcategory: "Nail Extensions", img: "/Services/builder gel.png" },
+  { name: "Shellac", category: "Nails", subcategory: "Gel Polish", img: "/Services/nails.jpeg" },
+  { name: "HydraFacial", category: "Skin Care", subcategory: "Facials", img: "/Services/hydrafacial.png" },
   { name: "Anti-Aging Treatment", category: "Skin Care", subcategory: "Facials" },
-  { name: "Signature Facial", category: "Skin Care", subcategory: "Facials", img: "/services/facial.jpeg" },
-  { name: "Red Light Therapy", category: "Skin Care", subcategory: "Facials", img: "/services/red light theraphy.jpg" },
-  { name: "Makeovers", category: "Skin Care", subcategory: "Make-up & Bridal", img: "/services/MAKEOVERS.jpeg" },
+  { name: "Signature Facial", category: "Skin Care", subcategory: "Facials", img: "/Services/facial.jpeg" },
+  { name: "Red Light Therapy", category: "Skin Care", subcategory: "Facials", img: "/Services/red light theraphy.jpg" },
+  { name: "Makeovers", category: "Skin Care", subcategory: "Make-up & Bridal", img: "/Services/MAKEOVERS.jpeg" },
   { name: "Bridal Makeup", category: "Skin Care", subcategory: "Make-up & Bridal" },
   { name: "Makeup", category: "Skin Care", subcategory: "Make-up & Bridal" },
-  { name: "Gentlemen's Cuts", category: "Barber", subcategory: "Grooming", img: "/services/gentlemans cut.jpg" },
-  { name: "Beard Trims & Shaping", category: "Barber", subcategory: "Grooming", img: "/services/beard triming and shaping.jpg" },
-  { name: "Gentlemen's Facials", category: "Barber", subcategory: "Grooming", img: "/services/gentlemans spa.jpeg" },
-  { name: "Hair & Beard Colour", category: "Barber", subcategory: "Grooming", img: "/services/beard and hair color.jpeg" },
+  { name: "Gentlemen's Cuts", category: "Barber", subcategory: "Grooming", img: "/Services/gentlemans cut.jpg" },
+  { name: "Beard Trims & Shaping", category: "Barber", subcategory: "Grooming", img: "/Services/beard triming and shaping.jpg" },
+  { name: "Gentlemen's Facials", category: "Barber", subcategory: "Grooming", img: "/Services/gentlemans spa.jpeg" },
+  { name: "Hair & Beard Colour", category: "Barber", subcategory: "Grooming", img: "/Services/beard and hair color.jpeg" },
   // ── Hair: Cuts & Styling ──
   { name: "Hair Cut & Styling - Women", desc: "Signature cut, consultation included", category: "Hair", subcategory: "Cuts & Styling" },
   { name: "Hair Cut & Styling - Men", desc: "Considered cut with proper consultation", category: "Hair", subcategory: "Cuts & Styling" },
@@ -557,7 +558,7 @@ export default function Services() {
               <span className="font-display text-lg italic">Book an appointment</span>
             </a>
             <a
-              href="/ivory%20atelier%20menu.pdf"
+              href="/Ivory%20Atelier%20Menu.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center gap-3 text-espresso hover:text-brass transition-colors duration-300 pb-1 border-b border-espresso/20 hover:border-brass"
@@ -568,6 +569,18 @@ export default function Services() {
           </div>
         </div>
       </section>
+
+      <nav aria-label="Service guides" className="mx-auto max-w-[1400px] px-5 sm:px-10 pb-12">
+        <h2 className="text-4xl mb-5 text-espresso">Explore services and prices</h2>
+        <div className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
+          {guides.map(({ slug, title }) => (
+            <a key={slug} href={"/services/" + slug}
+              className="flex items-center justify-between gap-3 border-b border-espresso/20 py-4 text-espresso hover:underline underline-offset-4">
+              {title} <span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      </nav>
 
       <section aria-label="Plan your salon visit" className="mx-auto max-w-[1400px] px-5 sm:px-10 pb-12">
         <div className="grid gap-6 border-y border-espresso/15 py-8 md:grid-cols-3">
@@ -652,7 +665,7 @@ export default function Services() {
                     Showing signature {sec.category.toLowerCase()} rituals.
                   </p>
                   <a
-                    href="/ivory%20atelier%20menu.pdf"
+                    href="/Ivory%20Atelier%20Menu.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[0.8rem] tracking-wider uppercase text-espresso/60 hover:text-brass transition-colors group flex items-center gap-2"
