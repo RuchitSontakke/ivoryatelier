@@ -1,4 +1,11 @@
 import Link from "next/link";
+import { pageMeta } from "@/lib/seo";
+
+export const metadata = pageMeta(
+  "/",
+  "Ivory Atelier | Luxury Hair, Nails & Beauty Salon in Juhu, Mumbai",
+  "Unisex hair, nail and beauty salon in JVPD Scheme, Juhu. Haircuts, balayage, Japanese head spa, HydraFacial and bridal makeup. Open daily, 10 AM – 9 PM.",
+);
 import heroInterior from "@/assets/hero-interior.jpg";
 import serviceHair from "@/assets/service-hair.jpg";
 import serviceNails from "@/assets/service-nails.jpg";

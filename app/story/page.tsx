@@ -70,9 +70,9 @@ export default function Story() {
           <div className="absolute bottom-0 inset-x-0 z-10 flex items-end justify-between px-6 pb-8 sm:px-14 sm:pb-12">
             {/* Bottom-left — large italic title */}
             <div>
-              <p className="font-display italic text-ivory text-4xl sm:text-6xl leading-none drop-shadow-2xl tracking-tight">
-                The Story
-              </p>
+              <h1 className="font-display italic text-ivory text-4xl sm:text-6xl leading-none drop-shadow-2xl tracking-tight">
+                The Story<span className="sr-only"> of Ivory Atelier, Juhu</span>
+              </h1>
               <p className="label text-ivory/70 tracking-[0.4em] text-[0.6rem] mt-3 uppercase drop-shadow-md">
                 IVORY ATELIER
               </p>

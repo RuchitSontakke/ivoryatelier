@@ -6,27 +6,15 @@ import { Footer } from "../src/components/site/Footer";
 import { BookButton } from "../src/components/site/BookButton";
 import { Suspense } from "react";
 import { Loader } from "../src/components/site/Loader";
+import { salonSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   metadataBase: new URL(origin),
   verification: { google: "B3idoi1_aFD4nwsV3J2tSElRopW0yd_gIF0Of2T_qhU" },
-  title: "Ivory Atelier - A quieter kind of beautiful.",
-  description: "Ivory Atelier is Mumbai's unhurried house for hair, nails and beauty.",
-  openGraph: {
-    title: "Ivory Atelier - A quieter kind of beautiful.",
-    description: "An atelier, not a salon. Hair · Nails · Beauty · Café.",
-    type: "website",
-    images: [
-      {
-        url: "/images/homepage-2.jpeg",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Ivory Atelier - A quieter kind of beautiful.",
-    images: ["/images/homepage-2.jpeg"],
-  },
+  title: "Ivory Atelier | Hair, Nails & Beauty Salon in Juhu, Mumbai",
+  description: "Ivory Atelier is Juhu's unhurried house for hair, nails and beauty, with Plume Café.",
+  openGraph: { siteName: "Ivory Atelier", type: "website", images: [{ url: "/images/homepage-2.jpeg" }] },
+  twitter: { card: "summary_large_image", images: ["/images/homepage-2.jpeg"] },
 };
 
 export default function RootLayout({
@@ -49,6 +37,10 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(salonSchema).replace(/</g, "\\u003c") }}
+        />
         <Suspense fallback={null}>
           <Loader />
         </Suspense>
