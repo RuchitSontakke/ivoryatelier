@@ -194,9 +194,9 @@ export default function Home() {
           <div>
             <p className="label text-brass tracking-[0.3em] uppercase">01 · Services</p>
             <h2 className="mt-4 font-display text-5xl leading-tight text-espresso sm:text-6xl tracking-tight">
-              The house signatures.
+              Hair, nails, beauty &amp; bridal.
               <br />
-              <span className="italic text-espresso/60">Three rituals guests return for.</span>
+              <span className="italic text-espresso/60">Four crafts, one unhurried house.</span>
             </h2>
             <p className="mt-6 text-lg sm:text-xl text-espresso/70 max-w-xl leading-relaxed font-light">
               Hair, nails, beauty, and the signature rituals Ivory Atelier is known for - each done in
@@ -260,7 +260,7 @@ export default function Home() {
             <h2 className="mt-4 font-display text-5xl leading-tight text-espresso sm:text-6xl">
               The house signatures.
               <br />
-              <span className="italic text-espresso/60">Three rituals guests return for.</span>
+              <span className="italic text-espresso/60">Four rituals guests return for.</span>
             </h2>
             <div className="mt-12 h-px w-12 bg-brass/40" />
             <p className="mt-8 text-espresso/55 leading-relaxed max-w-xs">
@@ -366,7 +366,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img
             src={serviceHair.src}
-            alt="Ivory Atelier Testimonials"
+            alt=""
             className="w-full h-full object-cover brightness-[0.5] sepia-[0.2] blur-md scale-110"
           />
           <div className="absolute inset-0 bg-espresso/60 mix-blend-multiply" />
@@ -375,9 +375,19 @@ export default function Home() {
         <div className="relative z-10 w-full flex flex-col items-center">
           <TestimonialsSlider />
 
-          <p className="mt-10 md:mt-14 font-display italic text-ivory/90 text-3xl md:text-4xl tracking-wide drop-shadow-md">
-            Straight from the chair.
-          </p>
+          <a
+            href={MAPS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-10 md:mt-14 flex flex-col items-center gap-2 text-center text-ivory/90 hover:text-ivory transition-colors"
+          >
+            <span className="font-display italic text-3xl md:text-4xl tracking-wide drop-shadow-md">
+              Rated 4.9 <span aria-hidden="true" className="text-brass">★</span> on Google
+            </span>
+            <span className="label tracking-[0.25em] text-ivory/70 underline underline-offset-4">
+              Read all 360+ reviews
+            </span>
+          </a>
         </div>
       </section>
 
