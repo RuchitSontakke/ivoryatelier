@@ -9,6 +9,7 @@ import { Loader } from "../src/components/site/Loader";
 
 export const metadata: Metadata = {
   metadataBase: new URL(origin),
+  verification: { google: "B3idoi1_aFD4nwsV3J2tSElRopW0yd_gIF0Of2T_qhU" },
   title: "Ivory Atelier - A quieter kind of beautiful.",
   description: "Ivory Atelier is Mumbai's unhurried house for hair, nails and beauty.",
   openGraph: {
