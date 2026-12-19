@@ -1,5 +1,15 @@
 import Link from "next/link";
 import { Plume } from "@/components/site/Plume";
+import {
+  ADDRESS_LINES,
+  EMAIL,
+  HOURS_LONG,
+  MAPS_EMBED_URL,
+  MAPS_URL,
+  PHONE_DISPLAY,
+  PHONE_TEL,
+  WHATSAPP_URL,
+} from "@/lib/business";
 
 export default function Contact() {
   return (
@@ -21,31 +31,35 @@ export default function Contact() {
 
         </div>
 
-        <div className="rounded-sm border border-espresso/15 bg-alabaster p-8 sm:p-12">
+        <div className="min-w-0 rounded-sm border border-espresso/15 bg-alabaster p-6 sm:p-12">
 
           <dl className="mt-8 space-y-8">
             {[
               {
                 k: "Address",
-                v: [
-                  { text: "Ground Floor, Plot Number 35" },
-                  { text: "Rameshwar, 10th Gulmohar Cross Rd" },
-                  { text: "Nutan Laxmi Society, JVPD Scheme" },
-                  { text: "Juhu, Vile Parle West" },
-                  { text: "Mumbai, Maharashtra 400049" },
-                ],
-                href: "https://www.google.com/maps/place/Ivory+Atelier/@19.1077575,72.8275881,938m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7c9b9acf4b747:0x6796209d19d4904c!8m2!3d19.1077575!4d72.830163!16s%2Fg%2F11zgm1q79v?entry=ttu&g_ep=EgoyMDI2MDcxMi4wIKXMDSoASAFQAw%3D%3D",
+                v: ADDRESS_LINES.map((text) => ({ text })),
+                href: MAPS_URL,
+              },
+              {
+                k: "Hours",
+                v: [{ text: HOURS_LONG }],
               },
               {
                 k: "Call",
-                v: [
-                  { text: "+91 99206 31414", href: "tel:+919920631414" },
-                ],
+                v: [{ text: PHONE_DISPLAY, href: PHONE_TEL }],
+              },
+              {
+                k: "WhatsApp",
+                v: [{ text: "Message us on WhatsApp", href: WHATSAPP_URL }],
+              },
+              {
+                k: "Email",
+                v: [{ text: EMAIL, href: `mailto:${EMAIL}` }],
               },
             ].map((row) => (
-              <div key={row.k} className="grid grid-cols-[100px_1fr] items-baseline gap-6 border-t border-espresso/10 pt-6">
+              <div key={row.k} className="grid grid-cols-[84px_minmax(0,1fr)] sm:grid-cols-[100px_minmax(0,1fr)] items-baseline gap-4 sm:gap-6 border-t border-espresso/10 pt-6">
                 <dt className="label text-brass">{row.k}</dt>
-                <dd className="space-y-1 font-display text-lg text-espresso">
+                <dd className="min-w-0 space-y-1 break-words font-display text-lg text-espresso">
                   {row.href ? (
                     <a href={row.href} target="_blank" rel="noopener noreferrer" className="block hover:text-brass transition-colors">
                       {row.v.map((line, i) => <p key={i}>{line.text}</p>)}
@@ -53,7 +67,12 @@ export default function Contact() {
                   ) : (
                     row.v.map((line, i) =>
                       "href" in line ? (
-                        <a key={i} href={line.href} className="block hover:text-brass transition-colors">
+                        <a
+                          key={i}
+                          href={line.href}
+                          {...(line.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                          className="block break-words hover:text-brass transition-colors"
+                        >
                           {line.text}
                         </a>
                       ) : (
@@ -66,6 +85,17 @@ export default function Contact() {
             ))}
           </dl>
         </div>
+      </div>
+
+      <div className="mt-14 overflow-hidden rounded-sm border border-espresso/15">
+        <iframe
+          title="Map showing Ivory Atelier in JVPD Scheme, Juhu, Mumbai"
+          src={MAPS_EMBED_URL}
+          className="block h-[360px] w-full sm:h-[440px]"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+        />
       </div>
     </section>
   );

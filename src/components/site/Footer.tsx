@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Plume } from "./Plume";
+import { ADDRESS_LINES, EMAIL, HOURS_LONG, MAPS_URL, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from "@/lib/business";
 
 export function Footer() {
   return (
@@ -52,13 +53,13 @@ export function Footer() {
           <div>
             <h4 className="label text-brass">Address</h4>
             <address className="mt-5 space-y-1 not-italic text-ivory/75">
-              <a href="https://www.google.com/maps/place/Ivory+Atelier/@19.1077575,72.8275881,938m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7c9b9acf4b747:0x6796209d19d4904c!8m2!3d19.1077575!4d72.830163!16s%2Fg%2F11zgm1q79v?entry=ttu&g_ep=EgoyMDI2MDcxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" className="block hover:text-brass transition-colors">
-                <p>Plot Number 35, Rameshwar</p>
-                <p>10th Gulmohar Cross Rd</p>
-                <p>Juhu, Mumbai 400049</p>
+              <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="block hover:text-brass transition-colors">
+                {ADDRESS_LINES.map((line) => <p key={line}>{line}</p>)}
               </a>
-              <a href="mailto:juhumanagement@ivoryatelierbeauty.com" className="block pt-3 hover:text-brass transition-colors">juhumanagement@ivoryatelierbeauty.com</a>
-              <a href="tel:+919920631414" className="block hover:text-brass transition-colors">+91 99206 31414</a>
+              <p className="pt-3">{HOURS_LONG}</p>
+              <a href={`mailto:${EMAIL}`} className="block pt-3 hover:text-brass transition-colors">{EMAIL}</a>
+              <a href={PHONE_TEL} className="block hover:text-brass transition-colors">{PHONE_DISPLAY}</a>
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="block hover:text-brass transition-colors">WhatsApp us</a>
             </address>
           </div>
         </div>
