@@ -3,8 +3,15 @@
 import React, { useState, useEffect } from "react";
 import { Plume } from "@/components/site/Plume";
 
+const HERO_ALTS: Record<string, string> = {
+  "/images/homepage-1.webp": "Close-up of glowing, dewy skin after a facial",
+  "/images/homepage-2.jpeg": "Long, glossy brown hair with soft waves",
+  "/images/whatsapp-1.jpeg": "A treatment room at Ivory Atelier with a facial bed and warm lighting",
+  "/images/whatsapp-3.jpeg": "The salon floor at Ivory Atelier with tan leather styling chairs",
+};
+
 const HERO_IMAGES = [
-  "/images/homepage-1.png",
+  "/images/homepage-1.webp",
   "/images/homepage-2.jpeg",
   "/images/whatsapp-1.jpeg",
   // "/images/whatsapp-2.jpeg",
@@ -47,7 +54,7 @@ export function HeroCarousel() {
             <img
               key={src}
               src={src}
-              alt="The Ivory Atelier reception and moments."
+              alt={isActive ? (HERO_ALTS[src] ?? "Inside Ivory Atelier, Juhu") : ""}
               width={1600}
               height={1920}
               className={`absolute inset-0 w-full aspect-[3/4] lg:max-h-[82vh] object-cover contrast-[1.05] sepia-[0.05] brightness-[0.98] group-hover:sepia-0 group-hover:brightness-100 group-hover:scale-[1.02] transition-all duration-[1500ms] ease-out ${zIndex} ${opacity}`}

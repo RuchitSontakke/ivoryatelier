@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/cafe",
     "/journey",
     "/story",
+    "/privacy",
     ...guides.map((g) => "/services/" + g.slug),
   ].map((path) => ({ url: origin + path }));
 }

@@ -3,6 +3,8 @@ import { Plume } from "@/components/site/Plume";
 import {
   ADDRESS_LINES,
   EMAIL,
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
   HOURS_LONG,
   MAPS_EMBED_URL,
   MAPS_URL,
@@ -55,6 +57,10 @@ export default function Contact() {
               {
                 k: "Email",
                 v: [{ text: EMAIL, href: `mailto:${EMAIL}` }],
+              },
+              {
+                k: "Instagram",
+                v: [{ text: `@${INSTAGRAM_HANDLE}`, href: INSTAGRAM_URL }],
               },
             ].map((row) => (
               <div key={row.k} className="grid grid-cols-[84px_minmax(0,1fr)] sm:grid-cols-[100px_minmax(0,1fr)] items-baseline gap-4 sm:gap-6 border-t border-espresso/10 pt-6">

@@ -23,6 +23,7 @@ const services = [
   {
     tag: "01",
     title: "Hair",
+    alt: "Long, glossy brown waves after a cut and blow-dry",
     price: "Cuts from ₹1,500",
     body: "Cut, colour and care in generous time - a considered consultation, a proper wash, and hands that know their work. Editorial finishes, natural weight, dimension that reads like light.",
     bullets: ["Signature Cut & Styling", "Global Colour & Highlights", "Balayage", "Bridal Hair Do", "The Ritual Blow-dry"],
@@ -33,6 +34,7 @@ const services = [
   {
     tag: "02",
     title: "Nails",
+    alt: "A dark, almond-shaped gel manicure",
     price: "Manicures from ₹1,200",
     body: "The classical manicure - soaked, shaped, buffed, and finished in colours drawn from the palette. Nothing bright, nothing hurried. Everything considered.",
     bullets: ["Atelier Manicure", "Atelier Pedicure", "Gel Finish", "Nail Art, Restrained"],
@@ -43,6 +45,7 @@ const services = [
   {
     tag: "03",
     title: "Beauty",
+    alt: "Glowing, dewy skin after a facial",
     price: "Facials from ₹4,000",
     body: "AI-guided facials, brows and finishing - quiet science, warm hands, and time enough to be still. Honest products made to last.",
     bullets: ["Ivory Signature Facial", "AI-Enhanced HydraFacial", "Red Light Therapy", "Face Gym", "Brow Architecture", "Occasion Make-up"],
@@ -53,6 +56,7 @@ const services = [
   {
     tag: "04",
     title: "Bridal",
+    alt: "A bride in a veil with soft, natural bridal make-up",
     price: "Bridal hair & make-up from ₹25,000",
     body: "For the day itself. Bridal hair and make-up, at the salon or at your venue, alongside a Pre-Bridal Package built around the two months before.",
     bullets: [],
@@ -220,7 +224,7 @@ export default function Home() {
           <div className="relative">
             <img
               src={spaceImg.src}
-              alt="Ivory Atelier interior - arched corridors, marble floors, warm brass fixtures."
+              alt="The Ivory Atelier lounge with a curved tan sofa, arched windows and styling stations"
               width={1600}
               height={1100}
               loading="lazy"
@@ -322,7 +326,7 @@ export default function Home() {
             <div className="mb-4">
               <img
                 src="/images/logo-plume-transparent.png"
-                alt="Plume Café"
+                alt="Plume Café logo"
                 className="h-24 sm:h-32 w-auto object-contain -ml-4"
               />
             </div>
@@ -350,7 +354,7 @@ export default function Home() {
           <figure className="order-1 md:order-2">
             <img
               src="/images/pause.jpeg"
-              alt="A pause worth staying for."
+              alt="A cup of coffee in afternoon light at Plume Café"
               width={1400}
               height={1200}
               loading="lazy"
@@ -395,7 +399,7 @@ export default function Home() {
       <section className="relative flex flex-col items-center justify-center overflow-hidden gradient-ivory px-5 py-16 text-center sm:px-10 sm:py-20">
         <img
           src="/images/logo-icon.png"
-          alt="Plume Graphic"
+          alt=""
           className="mx-auto h-24 w-auto object-contain animate-float"
         />
 
