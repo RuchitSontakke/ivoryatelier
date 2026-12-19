@@ -28,6 +28,11 @@ export const guides = [
       ["Women’s balayage", "From ₹9,000"],
       ["Men’s balayage", "From ₹5,000"],
       ["Partial highlights", "From ₹4,500"],
+      ["Classic highlights for women", "From ₹9,000"],
+      ["Classic highlights for men", "From ₹5,000"],
+      ["Women’s global colour", "From ₹6,000"],
+      ["Men’s global colour", "From ₹3,000"],
+      ["Root touch-up", "From ₹2,000"],
     ],
     question: "How light can I go in one visit?",
     advice:

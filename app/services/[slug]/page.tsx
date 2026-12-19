@@ -1,3 +1,4 @@
+import ServiceTracking from "../ServiceTracking";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -60,6 +61,7 @@ export default async function ServiceGuide(props: Props) {
   };
   return (
     <article className="mx-auto max-w-6xl px-6 pb-28 pt-28 sm:px-10 sm:pt-36 text-espresso">
+      <ServiceTracking slug={g.slug} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
