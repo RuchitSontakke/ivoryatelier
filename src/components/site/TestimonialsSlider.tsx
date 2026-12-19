@@ -8,23 +8,33 @@ type Testimonial = {
   text: string;
 };
 
+// Real 5-star reviews from Ivory Atelier's Google Business Profile, quoted as written.
+// Names shortened to first name + initial. Update from Google Maps when refreshing.
 const TESTIMONIALS: Testimonial[] = [
   {
-    name: "Mrunmayee Santosh Thakekar",
-    text: "My experience at ivory atelier was insane....!!\n\nThe service provided over here is up to date from start to end the behaviour of staff is friendly and polite if you want to experience luxurious self care or pamper yourself ivory atelier is the best choice!!",
+    name: "Palak S.",
+    text: "Had a wonderful experience, I went with my mom and we both had a lovely time experiencing their hair spa, pedicure and ohhh teas and snacks as well, we spent half the day there and didn’t even realise it, the staff was also very warm, overall 10/10 experience!! Must visit!! ❤️",
   },
   {
-    name: "Arundhati Sharma",
-    text: "A true sanctuary in the city. The attention to detail is unmatched. Every visit feels like a quiet retreat from the busy world outside. I highly recommend the signature facial.",
+    name: "Shilpi B.",
+    text: "I had a great experience at the Ivory Atelier Salon in Juhu. Got hair colour done and I’m more than satisfied and happy with the results. Shivam is the best and explains about the process and the after care too. The staff is very helpful and polite. Overall I loved the experience and ambiance of the salon.",
   },
   {
-    name: "Tanya Verma",
-    text: "Never felt so pampered. The team at Ivory Atelier knows exactly what they are doing. The space is stunning and the service is truly exceptional.",
+    name: "Kirti",
+    text: "My scalp was over acting because of the Mumbai weather and Ivory atelier came to my rescue. Amazing ambience and exceptional service by Asif! It was personalised and every inch of the service was wonderful and super rejuvenating. Thanks a lot!",
   },
   {
-    name: "Simran Kaur",
-    text: "The AI-guided facials are incredible. My skin has never felt better. The staff is so polite and they really take their time. You never feel rushed.",
-  }
+    name: "Raveena B.",
+    text: "I did the face sculpting with hydrofacial, Korean scalp treatment and mani/pedi. Everything was fantastic but the face sculpting and facial was my favourite. Great service and options",
+  },
+  {
+    name: "Agnieszka B.",
+    text: "Such a relaxing experience! Loved my pedicure and Korean head spa. The staff was so lovely and welcoming. Definitely worth a visit! ✨",
+  },
+  {
+    name: "Manvi A.",
+    text: "I got the japanese hair spa, which included body massage + face massage, it was overall a very amazing experience! i feel very relaxed, my services were provided by priya! x",
+  },
 ];
 
 export function TestimonialsSlider() {
@@ -105,14 +115,17 @@ export function TestimonialsSlider() {
             </div>
             
             <div className="flex gap-1.5 mb-6">
+              <span className="sr-only">5 out of 5 stars</span>
               {[1, 2, 3, 4, 5].map((i) => (
                 <Star key={i} className="h-5 w-5 fill-espresso text-espresso" />
               ))}
             </div>
 
-            <div className="text-espresso/80 text-sm md:text-[1.05rem] leading-[1.7] whitespace-pre-line font-light">
+            <blockquote className="text-espresso/80 text-sm md:text-[1.05rem] leading-[1.7] whitespace-pre-line font-light">
               {t.text}
-            </div>
+            </blockquote>
+
+            <p className="mt-auto pt-6 label text-[0.6rem] tracking-[0.25em] text-espresso/45">Google review</p>
           </article>
         ))}
       </div>

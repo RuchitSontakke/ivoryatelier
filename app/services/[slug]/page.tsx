@@ -56,6 +56,17 @@ export default async function ServiceGuide(props: Props) {
     image: origin + g.image,
     provider,
   };
+  const faqSchema = g.faqs.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: g.faqs.map(([q, ans]) => ({
+          "@type": "Question",
+          name: q,
+          acceptedAnswer: { "@type": "Answer", text: ans },
+        })),
+      }
+    : null;
   return (
     <article className="mx-auto max-w-6xl px-6 pb-28 pt-28 sm:px-10 sm:pt-36 text-espresso">
       <ServiceTracking slug={g.slug} />
@@ -63,6 +74,12 @@ export default async function ServiceGuide(props: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }}
+        />
+      )}
       <div className="grid items-center gap-9 md:grid-cols-2 md:gap-16">
         <div>
           <a className="label underline underline-offset-4" href="/services">
@@ -94,7 +111,7 @@ export default async function ServiceGuide(props: Props) {
         <div className="relative aspect-[5/3] overflow-hidden rounded-t-full md:aspect-[5/6]">
           <Image
             src={g.image}
-            alt=""
+            alt={g.title + " at Ivory Atelier"}
             fill
             priority
             sizes="(min-width: 768px) 500px, 94vw"
@@ -128,6 +145,35 @@ export default async function ServiceGuide(props: Props) {
           <p className="leading-7">{g.advice}</p>
         </section>
       </div>
+      {g.included.length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-4xl">What’s included</h2>
+          <ul className="mt-6 grid gap-x-12 gap-y-3 md:grid-cols-2">
+            {g.included.map((item) => (
+              <li key={item} className="flex gap-3 leading-7">
+                <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-brass" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {g.faqs.length > 0 && (
+        <section className="mt-12 border-t border-espresso/20 pt-12">
+          <h2 className="text-4xl">Frequently asked questions</h2>
+          <div className="mt-6 divide-y divide-espresso/15 border-y border-espresso/15">
+            {g.faqs.map(([q, ans]) => (
+              <details key={q} className="group py-5">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg [&::-webkit-details-marker]:hidden">
+                  <h3 className="font-normal">{q}</h3>
+                  <span aria-hidden="true" className="text-2xl leading-none text-brass transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <p className="mt-3 max-w-3xl leading-7 text-espresso/80">{ans}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
       <section className="mt-12">
         <h2 className="text-4xl">Visit Ivory Atelier</h2>
         <p className="mt-4">{ADDRESS_FULL}</p>

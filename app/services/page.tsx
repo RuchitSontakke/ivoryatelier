@@ -34,7 +34,7 @@ const ALL_SERVICES: Service[] = [
   { name: "Manicure & Pedicure", price: "From ₹1,200", category: "Nails", subcategory: "Manicure", img: "/Services/manicure.jpeg" },
   { name: "Gel Extensions", price: "From ₹3,200", category: "Nails", subcategory: "Nail Extensions", img: "/Services/gel extensions.jpeg" },
   { name: "Nail Art", category: "Nails", subcategory: "Gel Polish" },
-  { name: "Builder Gel", category: "Nails", subcategory: "Nail Extensions", img: "/Services/builder gel.png" },
+  { name: "Builder Gel", price: "From ₹3,250", category: "Nails", subcategory: "Nail Extensions", img: "/Services/builder gel.png" },
   { name: "Shellac", price: "From ₹1,200", category: "Nails", subcategory: "Gel Polish", img: "/Services/nails.jpeg" },
   { name: "HydraFacial", price: "₹7,000", category: "Skin Care", subcategory: "Facials", img: "/Services/hydrafacial.png" },
   { name: "Anti-Aging Treatment", category: "Skin Care", subcategory: "Facials" },
