@@ -161,7 +161,7 @@ export function Nav() {
             onClick={() => setOpen(false)}
             className="mt-5 flex items-center justify-between rounded-full bg-espresso px-6 py-4 text-alabaster transition-opacity hover:opacity-90"
           >
-            <span className="font-display text-xl italic">Book Consultation</span>
+            <span className="font-display text-xl italic">Book an appointment</span>
             <Plume className="h-5 w-5 shrink-0 text-brass" />
           </a>
         </nav>

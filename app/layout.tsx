@@ -4,6 +4,7 @@ import "../src/styles.css";
 import { Nav } from "../src/components/site/Nav";
 import { Footer } from "../src/components/site/Footer";
 import { BookButton } from "../src/components/site/BookButton";
+import { WhatsAppButton } from "../src/components/site/WhatsAppButton";
 import { Suspense } from "react";
 import { Loader } from "../src/components/site/Loader";
 import { salonSchema } from "@/lib/schema";
@@ -51,6 +52,7 @@ export default function RootLayout({
           </main>
           <Footer />
           <BookButton />
+          <WhatsAppButton />
         </div>
       </body>
     </html>
