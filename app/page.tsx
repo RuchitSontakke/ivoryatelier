@@ -7,6 +7,7 @@ import serviceBridal from "@/assets/service-bridal.jpg";
 import spaceImg from "@/assets/space.jpg";
 import cafeImg from "@/assets/cafe.jpg";
 import { Plume } from "@/components/site/Plume";
+import { HOURS_LONG, HOURS_SHORT, MAPS_URL } from "@/lib/business";
 import { ServicesCarousel } from "@/components/site/ServicesCarousel";
 import { TestimonialsSlider } from "@/components/site/TestimonialsSlider";
 import { SignatureSlider } from "@/components/site/SignatureSlider";
@@ -93,17 +94,18 @@ export default function Home() {
             <div className="mt-6 flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-sm text-espresso/80">
               <a href="tel:+919920631414" className="underline underline-offset-4 hover:text-brass">Call +91 99206 31414</a>
               <Link href="/contact" className="underline underline-offset-4 hover:text-brass">Find us in JVPD, Juhu</Link>
+              <span className="lg:hidden">{HOURS_LONG}</span>
             </div>
 
             <dl className="mt-10 md:mt-16 hidden lg:grid max-w-md grid-cols-3 gap-4 md:gap-6 border-t border-espresso/15 pt-6 md:pt-8 animate-fade-up [animation-delay:800ms]">
               <div>
                 <dt className="label text-espresso/50">Hours</dt>
-                <dd className="mt-1 md:mt-2 font-display text-lg md:text-xl text-espresso">10 - 8</dd>
+                <dd className="mt-1 md:mt-2 font-display text-lg md:text-xl text-espresso">{HOURS_SHORT}</dd>
               </div>
               <div>
                 <dt className="label text-espresso/50">Address</dt>
                 <dd className="mt-1 md:mt-2 font-display text-lg md:text-xl text-espresso">
-                  <a href="https://maps.google.com/?q=Ground+Floor+Plot+Number+35+Rameshwar+10th+Gulmohar+Cross+Rd+Juhu+Vile+Parle+West+Mumbai+Maharashtra+400049" className="hover:text-brass transition-colors">
+                  <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="hover:text-brass transition-colors">
                     Juhu
                   </a>
                 </dd>

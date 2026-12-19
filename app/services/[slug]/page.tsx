@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { guides, origin } from "../guides";
+import { ADDRESS_FULL, GEO, HOURS_LONG, MAPS_URL, OPENING_HOURS_SPEC, POSTAL_ADDRESS, PHONE_E164 } from "@/lib/business";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -40,15 +41,11 @@ export default async function ServiceGuide(props: Props) {
     "@id": origin + "/#salon",
     name: "Ivory Atelier",
     url: origin,
-    telephone: "+919920631414",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Ground Floor, Plot 35, Rameshwar, 10th Road, JVPD Scheme, Juhu",
-      addressLocality: "Mumbai",
-      addressRegion: "Maharashtra",
-      postalCode: "400049",
-      addressCountry: "IN",
-    },
+    telephone: PHONE_E164,
+    address: POSTAL_ADDRESS,
+    geo: { "@type": "GeoCoordinates", ...GEO },
+    hasMap: MAPS_URL,
+    openingHoursSpecification: [OPENING_HOURS_SPEC],
   };
   const schema = {
     "@context": "https://schema.org",
@@ -133,11 +130,11 @@ export default async function ServiceGuide(props: Props) {
       </div>
       <section className="mt-12">
         <h2 className="text-4xl">Visit Ivory Atelier</h2>
-        <p className="mt-4">{provider.address.streetAddress}, Mumbai 400049</p>
-        <p className="mt-2">Daily from 10 am to 9 pm</p>
+        <p className="mt-4">{ADDRESS_FULL}</p>
+        <p className="mt-2">{HOURS_LONG}</p>
         <div className="mt-4 flex flex-wrap gap-6 underline underline-offset-4">
           <a href="tel:+919920631414">Call +91 99206 31414</a>
-          <a href="/contact">Map and directions</a>
+          <a href={MAPS_URL} target="_blank" rel="noopener noreferrer">Map and directions</a>
         </div>
       </section>
       <nav aria-label="Related services" className="mt-12 flex flex-wrap gap-6">

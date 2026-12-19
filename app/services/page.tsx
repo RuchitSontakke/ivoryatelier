@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useRef, useEffect } from "react";
 import { guides } from "./guides";
+import { ADDRESS_FULL, HOURS_LONG, MAPS_URL } from "@/lib/business";
 import Image from "next/image";
 import serviceHair from "@/assets/service-hair.jpg";
 import serviceNails from "@/assets/service-nails.jpg";
@@ -594,10 +595,11 @@ export default function Services() {
           </div>
           <div>
             <h2 className="font-display text-2xl text-espresso">Visit Ivory Atelier in Juhu</h2>
-            <p className="mt-3 text-espresso/75 leading-relaxed">Plot Number 35, Rameshwar, 10th Gulmohar Cross Road, JVPD Scheme, Juhu, Mumbai 400049.</p>
+            <p className="mt-3 text-espresso/75 leading-relaxed">{ADDRESS_FULL}.</p>
+            <p className="mt-2 text-espresso/75">{HOURS_LONG}</p>
             <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-espresso underline underline-offset-4">
               <a href="tel:+919920631414" className="hover:text-brass">Call +91 99206 31414</a>
-              <a href="/contact" className="hover:text-brass">Get directions</a>
+              <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="hover:text-brass">Get directions</a>
             </div>
           </div>
         </div>
