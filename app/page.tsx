@@ -23,33 +23,37 @@ const services = [
   {
     tag: "01",
     title: "Hair",
+    price: "Cuts from ₹1,500",
     body: "Cut, colour and care in generous time - a considered consultation, a proper wash, and hands that know their work. Editorial finishes, natural weight, dimension that reads like light.",
     bullets: ["Signature Cut & Styling", "Global Colour & Highlights", "Balayage", "Bridal Hair Do", "The Ritual Blow-dry"],
     img: serviceHair,
-    cta: "Book a consultation",
+    cta: "Book an appointment",
     ctaLink: "https://dingg.app/booking/ivory-atelier-juhu"
   },
   {
     tag: "02",
     title: "Nails",
+    price: "Manicures from ₹1,200",
     body: "The classical manicure - soaked, shaped, buffed, and finished in colours drawn from the palette. Nothing bright, nothing hurried. Everything considered.",
     bullets: ["Atelier Manicure", "Atelier Pedicure", "Gel Finish", "Nail Art, Restrained"],
     img: serviceNails,
-    cta: "Book a consultation",
+    cta: "Book an appointment",
     ctaLink: "https://dingg.app/booking/ivory-atelier-juhu"
   },
   {
     tag: "03",
     title: "Beauty",
+    price: "Facials from ₹4,000",
     body: "AI-guided facials, brows and finishing - quiet science, warm hands, and time enough to be still. Honest products made to last.",
     bullets: ["Ivory Signature Facial", "AI-Enhanced HydraFacial", "Red Light Therapy", "Face Gym", "Brow Architecture", "Occasion Make-up"],
     img: serviceBeauty,
-    cta: "Book a consultation",
+    cta: "Book an appointment",
     ctaLink: "https://dingg.app/booking/ivory-atelier-juhu"
   },
   {
     tag: "04",
     title: "Bridal",
+    price: "Bridal hair & make-up from ₹25,000",
     body: "For the day itself. Bridal hair and make-up, at the salon or at your venue, alongside a Pre-Bridal Package built around the two months before.",
     bullets: [],
     img: serviceBridal,
@@ -406,7 +410,7 @@ export default function Home() {
           href="https://dingg.app/booking/ivory-atelier-juhu"
           className="group/btn relative mt-14 inline-flex items-center gap-6 rounded-none bg-espresso px-10 py-5 text-ivory transition-all duration-500 hover:bg-ink hover:text-brass shadow-xl hover:shadow-[0_15px_40px_-10px_rgba(168,138,86,0.25)] border border-transparent hover:border-brass/30"
         >
-          <span className="font-display text-xl italic tracking-wide">Book a consultation</span>
+          <span className="font-display text-xl italic tracking-wide">Book an appointment</span>
           <span className="relative z-10 transition-transform duration-500 group-hover/btn:translate-x-2 text-brass">→</span>
         </a>
       </section>

@@ -19,33 +19,34 @@ interface Service {
   category: string;       // "Hair" | "Skin Care" | "Nails"
   subcategory: string;    // e.g. "Cuts & Styling", "Colour", "Facials"…
   img?: string;           // Optional thumbnail image
+  price?: string;         // Starting price shown on the card (from the menu)
 }
 
 // ─── All Services (no prices) ─────────────────────────────────────────────────
 
 const ALL_SERVICES: Service[] = [
   // ── New Services from Board ──
-  { name: "Hair Cutting & Styling", category: "Hair", subcategory: "Cuts & Styling", img: "/Services/hair cutting and styling.jpeg" },
-  { name: "Hair Color", category: "Hair", subcategory: "Colour", img: "/Services/hair color.jpeg" },
-  { name: "Korean Hair Treatment", category: "Hair", subcategory: "Treatments", img: "/Services/korean hair treatment.jpeg" },
+  { name: "Hair Cutting & Styling", price: "From ₹1,500", category: "Hair", subcategory: "Cuts & Styling", img: "/Services/hair cutting and styling.jpeg" },
+  { name: "Hair Color", price: "From ₹2,000", category: "Hair", subcategory: "Colour", img: "/Services/hair color.jpeg" },
+  { name: "Korean Hair Treatment", price: "From ₹3,000", category: "Hair", subcategory: "Treatments", img: "/Services/korean hair treatment.jpeg" },
   { name: "Japanese Head Spa", category: "Hair", subcategory: "Head Spa" },
   { name: "Korean Glass Hair", category: "Hair", subcategory: "Treatments" },
-  { name: "Manicure & Pedicure", category: "Nails", subcategory: "Manicure", img: "/Services/manicure.jpeg" },
-  { name: "Gel Extensions", category: "Nails", subcategory: "Nail Extensions", img: "/Services/gel extensions.jpeg" },
+  { name: "Manicure & Pedicure", price: "From ₹1,200", category: "Nails", subcategory: "Manicure", img: "/Services/manicure.jpeg" },
+  { name: "Gel Extensions", price: "From ₹3,200", category: "Nails", subcategory: "Nail Extensions", img: "/Services/gel extensions.jpeg" },
   { name: "Nail Art", category: "Nails", subcategory: "Gel Polish" },
   { name: "Builder Gel", category: "Nails", subcategory: "Nail Extensions", img: "/Services/builder gel.png" },
-  { name: "Shellac", category: "Nails", subcategory: "Gel Polish", img: "/Services/nails.jpeg" },
-  { name: "HydraFacial", category: "Skin Care", subcategory: "Facials", img: "/Services/hydrafacial.png" },
+  { name: "Shellac", price: "From ₹1,200", category: "Nails", subcategory: "Gel Polish", img: "/Services/nails.jpeg" },
+  { name: "HydraFacial", price: "₹7,000", category: "Skin Care", subcategory: "Facials", img: "/Services/hydrafacial.png" },
   { name: "Anti-Aging Treatment", category: "Skin Care", subcategory: "Facials" },
-  { name: "Signature Facial", category: "Skin Care", subcategory: "Facials", img: "/Services/facial.jpeg" },
-  { name: "Red Light Therapy", category: "Skin Care", subcategory: "Facials", img: "/Services/red light theraphy.jpg" },
-  { name: "Makeovers", category: "Skin Care", subcategory: "Make-up & Bridal", img: "/Services/MAKEOVERS.jpeg" },
+  { name: "Signature Facial", price: "₹14,000", category: "Skin Care", subcategory: "Facials", img: "/Services/facial.jpeg" },
+  { name: "Red Light Therapy", price: "₹3,500", category: "Skin Care", subcategory: "Facials", img: "/Services/red light theraphy.jpg" },
+  { name: "Makeovers", price: "From ₹5,000", category: "Skin Care", subcategory: "Make-up & Bridal", img: "/Services/MAKEOVERS.jpeg" },
   { name: "Bridal Makeup", category: "Skin Care", subcategory: "Make-up & Bridal" },
   { name: "Makeup", category: "Skin Care", subcategory: "Make-up & Bridal" },
-  { name: "Gentlemen's Cuts", category: "Barber", subcategory: "Grooming", img: "/Services/gentlemans cut.jpg" },
+  { name: "Gentlemen's Cuts", price: "From ₹1,500", category: "Barber", subcategory: "Grooming", img: "/Services/gentlemans cut.jpg" },
   { name: "Beard Trims & Shaping", category: "Barber", subcategory: "Grooming", img: "/Services/beard triming and shaping.jpg" },
   { name: "Gentlemen's Facials", category: "Barber", subcategory: "Grooming", img: "/Services/gentlemans spa.jpeg" },
-  { name: "Hair & Beard Colour", category: "Barber", subcategory: "Grooming", img: "/Services/beard and hair color.jpeg" },
+  { name: "Hair & Beard Colour", price: "From ₹2,000", category: "Barber", subcategory: "Grooming", img: "/Services/beard and hair color.jpeg" },
   // ── Hair: Cuts & Styling ──
   { name: "Hair Cut & Styling - Women", desc: "Signature cut, consultation included", category: "Hair", subcategory: "Cuts & Styling" },
   { name: "Hair Cut & Styling - Men", desc: "Considered cut with proper consultation", category: "Hair", subcategory: "Cuts & Styling" },
@@ -301,9 +302,14 @@ function ServiceCard({
             <Highlighted text={service.desc} query={query} />
           </p>
         )}
-        <span className={`mt-2.5 inline-block label text-[0.55rem] tracking-[0.2em] uppercase ${CAT_ACCENT[service.category] ?? "text-espresso/30"}`}>
-          {service.subcategory}
-        </span>
+        <div className="mt-2.5 flex items-baseline justify-between gap-3">
+          <span className={`label text-[0.55rem] tracking-[0.2em] uppercase ${CAT_ACCENT[service.category] ?? "text-espresso/30"}`}>
+            {service.subcategory}
+          </span>
+          {service.price && (
+            <span className="font-display text-base text-espresso">{service.price}</span>
+          )}
+        </div>
       </div>
     </button>
   );
@@ -415,6 +421,10 @@ function ServiceDrawer({
             {service.name}
           </h2>
 
+          {service.price && (
+            <p className="mt-2 font-display text-2xl text-brass">{service.price}</p>
+          )}
+
           {/* Description */}
           {service.desc && (
             <p className="mt-4 text-espresso/60 leading-relaxed text-base max-w-lg">
@@ -444,7 +454,7 @@ function ServiceDrawer({
             className="mt-6 flex items-center justify-between gap-4 bg-espresso text-ivory px-7 py-5 hover:bg-ink transition-colors duration-300 group"
           >
             <div>
-              <p className="font-display text-xl italic">Book a consultation</p>
+              <p className="font-display text-xl italic">Book an appointment</p>
               <p className="label text-[0.62rem] text-ivory/40 tracking-[0.2em] mt-0.5">Opens booking page</p>
             </div>
             <span className="text-brass text-xl transition-transform duration-300 group-hover:translate-x-1">→</span>
@@ -703,7 +713,7 @@ export default function Services() {
               <span className="italic text-brass">We'll take care of the rest.</span>
             </h2>
             <p className="mt-4 text-espresso/50 max-w-md leading-relaxed">
-              Not sure what you need? Book a consultation - we'll guide you through it.
+              Not sure what you need? Book an appointment and we'll start with a consultation.
             </p>
           </div>
           <a
@@ -712,7 +722,7 @@ export default function Services() {
             rel="noopener noreferrer"
             className="shrink-0 group inline-flex items-center gap-4 bg-espresso border border-espresso px-8 sm:px-10 py-5 text-ivory hover:bg-ink hover:border-brass/30 hover:text-brass transition-all duration-300"
           >
-            <span className="font-display text-xl italic">Book a consultation</span>
+            <span className="font-display text-xl italic">Book an appointment</span>
             <span className="transition-transform duration-300 group-hover:translate-x-2 text-brass">→</span>
           </a>
         </div>

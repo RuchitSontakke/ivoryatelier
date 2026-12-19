@@ -45,7 +45,7 @@ export function Footer() {
                 <li><Link href="/services/hair-salon-juhu" className="hover:text-brass">Hair</Link></li>
                 <li><Link href="/services/luxury-nail-salon-juhu" className="hover:text-brass">Nails</Link></li>
                 <li><Link href="/services/luxury-facials-juhu" className="hover:text-brass">Beauty</Link></li>
-                <li><a href="https://dingg.app/booking/ivory-atelier-juhu" target="_blank" rel="noopener noreferrer" className="hover:text-brass">Book a Consultation</a></li>
+                <li><a href="https://dingg.app/booking/ivory-atelier-juhu" target="_blank" rel="noopener noreferrer" className="hover:text-brass">Book an appointment</a></li>
               </ul>
             </div>
           </div>

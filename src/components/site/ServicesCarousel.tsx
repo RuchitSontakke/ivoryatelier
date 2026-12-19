@@ -8,6 +8,7 @@ type Service = {
   title: string;
   body: string;
   bullets: string[];
+  price?: string;
   img: any;
   cta: string;
   ctaLink: string;
@@ -102,6 +103,9 @@ export function ServicesCarousel({ services }: { services: Service[] }) {
                   <h3 className="font-display text-2xl text-espresso tracking-tight">{s.title}</h3>
                 </div>
                 
+                {s.price && (
+                  <p className="mb-2 font-display text-lg text-brass">{s.price}</p>
+                )}
                 <p className="text-espresso/70 leading-relaxed text-xs sm:text-sm mb-3 line-clamp-3">{s.body}</p>
                 
                 {s.bullets.length > 0 && (

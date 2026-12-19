@@ -24,7 +24,7 @@ export default function Contact() {
             href="https://dingg.app/booking/ivory-atelier-juhu"
             className="group mt-10 inline-flex items-center gap-4 rounded-none bg-espresso px-8 py-4 text-ivory transition-all duration-500 hover:bg-ink hover:text-brass shadow-lg hover:shadow-[0_10px_30px_-10px_rgba(168,138,86,0.2)] border border-transparent hover:border-brass/30"
           >
-            <span className="font-display text-lg italic tracking-wide">Book a consultation</span>
+            <span className="font-display text-lg italic tracking-wide">Book an appointment</span>
             <span className="relative z-10 transition-transform duration-500 group-hover:translate-x-2 text-brass">→</span>
           </a>
 
