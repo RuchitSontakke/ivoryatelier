@@ -648,7 +648,7 @@ export default function Services() {
               <div className="relative aspect-[21/9] sm:aspect-[16/9] md:aspect-[3/4] rounded-2xl md:rounded-3xl overflow-hidden shadow-[0_8px_30px_rgba(51,38,29,0.08)] border border-espresso/5">
                 <Image
                   src={sec.img}
-                  alt={sec.category}
+                  alt={`${sec.category} services at Ivory Atelier`}
                   placeholder="blur"
                   fill
                   sizes="(max-width: 768px) 100vw, 40vw"

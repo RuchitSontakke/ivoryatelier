@@ -31,6 +31,14 @@ const acts = [
   },
 ];
 
+const HOUR_ALTS = [
+  "A guest relaxing on a treatment bed by candlelight",
+  "A therapist gives a guest a gentle head and face massage",
+  "A guest in a robe enjoying a scalp massage",
+  "A guest under warm steam during a head spa",
+  "A guest’s hair being washed at a basin",
+];
+
 const HOUR_IMAGES = [
   "/images/hour/hour-1.jpg",
   "/images/hour/hour-2.jpg",
@@ -55,7 +63,7 @@ export default function Journey() {
         <img
           key={src}
           src={src}
-          alt={`Ivory Atelier - The Hour ${idx + 1}`}
+          alt={idx === currentImg ? HOUR_ALTS[idx] : ""}
           className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${idx === currentImg ? "opacity-100" : "opacity-0"}`}
         />
       ))}
@@ -124,7 +132,7 @@ export default function Journey() {
                     <span className="grid h-11 w-11 place-items-center rounded-full border border-espresso/15 bg-ivory text-espresso/30 transition-all duration-700 group-hover:border-brass group-hover:text-brass group-hover:scale-110 group-hover:shadow-[0_0_20px_rgba(182,141,64,0.15)] md:h-[72px] md:w-[72px]">
                       <img
                         src="/images/logo-icon.png"
-                        alt="Plume Graphic"
+                        alt=""
                         className="h-5 w-auto md:h-8 object-contain transition-all duration-700 group-hover:rotate-[360deg] opacity-50 group-hover:opacity-100"
                       />
                     </span>

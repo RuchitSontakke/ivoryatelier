@@ -32,8 +32,9 @@ export default function Story() {
 
           {/* Background Image — let it breathe */}
           <img
-            src="/images/facade.png"
-            alt="Ivory Atelier House facade"
+            src="/images/facade.webp"
+            alt="The white facade and arched wooden doorway of Ivory Atelier in JVPD Scheme, Juhu"
+            fetchPriority="high"
             className="absolute inset-0 w-full h-full object-cover object-[center_15%] contrast-[1.1] brightness-[0.75]"
           />
 
@@ -139,7 +140,9 @@ export default function Story() {
             <figure className="relative w-full h-[40vh] md:h-auto aspect-square md:aspect-[7/8] rounded-sm overflow-hidden group md:shadow-[0_20px_40px_-15px_rgba(51,38,29,0.25)]">
               <img
                 src="/images/story/club-3.jpg"
-                alt="Interior of Ivory Atelier"
+                alt="The nail bar at Ivory Atelier with tan leather chairs and warm lighting"
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover contrast-[1.05] sepia-[0.1] brightness-[0.95] transition-transform duration-[2000ms] ease-out group-hover:scale-[1.02]"
               />
               <div className="absolute inset-0 bg-espresso/5 mix-blend-multiply pointer-events-none"></div>
@@ -157,7 +160,8 @@ export default function Story() {
             <div className="md:col-span-5 flex justify-center md:justify-start">
               <img
                 src="/images/logo-icon.png"
-                alt="Plume Graphic"
+                alt=""
+                loading="lazy"
                 className="h-40 w-auto md:h-72 object-contain animate-float"
               />
             </div>
@@ -226,7 +230,9 @@ export default function Story() {
             <img
               key={src}
               src={src}
-              alt={`Ivory Atelier Club ${idx + 1}`}
+              alt={idx === currentImg ? `Inside Ivory Atelier, photo ${idx + 1} of ${CLUB_IMAGES.length}` : ""}
+              loading="lazy"
+              decoding="async"
               className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${idx === currentImg ? "opacity-100" : "opacity-0"}`}
             />
           ))}

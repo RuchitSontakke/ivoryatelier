@@ -50,7 +50,7 @@ export const guides = [
   {
     slug: "japanese-head-spa-mumbai",
     title: "Japanese Head Spa in Mumbai",
-    image: "/images/signature-2.png",
+    image: "/images/signature-2.webp",
     intro:
       "Settle into a quiet ritual in Juhu. We start with an AI-assisted scalp analysis, then follow with a deep cleanse, head massage, steam and a hydrating face mask.",
     options: [

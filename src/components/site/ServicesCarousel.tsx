@@ -9,6 +9,7 @@ type Service = {
   body: string;
   bullets: string[];
   price?: string;
+  alt?: string;
   img: any;
   cta: string;
   ctaLink: string;
@@ -93,7 +94,7 @@ export function ServicesCarousel({ services }: { services: Service[] }) {
               <div className="relative overflow-hidden rounded-t-lg">
                 <img
                   src={typeof s.img === 'string' ? s.img : s.img.src}
-                  alt={s.title}
+                  alt={s.alt ?? s.title}
                   className="aspect-[4/3] w-full object-cover object-[50%_25%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>

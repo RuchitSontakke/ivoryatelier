@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Plume } from "./Plume";
-import { ADDRESS_LINES, EMAIL, HOURS_LONG, MAPS_URL, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from "@/lib/business";
+import { ADDRESS_LINES, EMAIL, HOURS_LONG, INSTAGRAM_HANDLE, INSTAGRAM_URL, MAPS_URL, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from "@/lib/business";
 
 export function Footer() {
   return (
@@ -60,12 +60,15 @@ export function Footer() {
               <a href={`mailto:${EMAIL}`} className="block pt-3 hover:text-brass transition-colors">{EMAIL}</a>
               <a href={PHONE_TEL} className="block hover:text-brass transition-colors">{PHONE_DISPLAY}</a>
               <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="block hover:text-brass transition-colors">WhatsApp us</a>
+              <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="block hover:text-brass transition-colors">Instagram @{INSTAGRAM_HANDLE}</a>
             </address>
           </div>
         </div>
 
         <div className="mt-20 flex flex-col items-start justify-between gap-4 border-t border-ivory/10 pt-8 sm:flex-row sm:items-center">
-          <p className="label text-ivory/45">© 2026 Ivory Atelier · Volume I</p>
+          <p className="label text-ivory/45">
+            © 2026 Ivory Atelier · <Link href="/privacy" className="hover:text-brass transition-colors">Privacy policy</Link>
+          </p>
           <p className="label text-ivory/45">
             Held to calm, craft &amp; warmth.
           </p>

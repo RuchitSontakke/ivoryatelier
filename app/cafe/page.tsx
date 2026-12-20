@@ -144,7 +144,7 @@ export default function Cafe() {
             <div className="mb-8 relative h-28 sm:h-36 w-48 sm:w-64 -ml-4">
               <Image
                 src="/images/logo-plume-transparent.png"
-                alt="Plume Café"
+                alt="Plume Café logo"
                 fill
                 sizes="(max-width: 640px) 192px, 256px"
                 quality={20}
@@ -167,7 +167,7 @@ export default function Cafe() {
               <Image
                 key={src}
                 src={src}
-                alt="Plume Cafe"
+                alt={idx === 0 ? "A cup of coffee in afternoon light at Plume Café" : "A latte with leaf-pattern art on a wooden tray at Plume Café"}
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 quality={20}

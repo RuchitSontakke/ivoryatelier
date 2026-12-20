@@ -5,6 +5,8 @@ export const PHONE_DISPLAY = "+91 99206 31414";
 export const PHONE_TEL = "tel:+919920631414";
 export const PHONE_E164 = "+919920631414";
 export const EMAIL = "juhumanagement@ivoryatelierbeauty.com";
+export const INSTAGRAM_HANDLE = "ivoryatelierjuhu";
+export const INSTAGRAM_URL = "https://www.instagram.com/ivoryatelierjuhu/";
 export const WHATSAPP_URL =
   "https://wa.me/919920631414?text=" +
   encodeURIComponent("Hello Ivory Atelier, I'd like to book an appointment.");
