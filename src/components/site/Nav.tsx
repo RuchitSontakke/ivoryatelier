@@ -69,7 +69,7 @@ export function Nav() {
             <span data-brand="wordmark" className="font-display text-base tracking-[0.3em] uppercase text-brass font-semibold sm:text-xl sm:tracking-[0.36em]">
               Ivory Atelier
             </span>
-            <span className="mt-1 text-[0.52rem] tracking-[0.2em] uppercase font-sans font-normal text-espresso/60 sm:mt-1.5 sm:text-[0.6rem] sm:tracking-[0.22em]">
+            <span className="mt-1 text-[0.52rem] tracking-[0.2em] uppercase font-sans font-normal text-espresso/75 sm:mt-1.5 sm:text-[0.6rem] sm:tracking-[0.22em]">
               Hair · Nails · Beauty · Café
             </span>
           </span>

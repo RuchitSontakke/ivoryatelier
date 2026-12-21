@@ -105,7 +105,7 @@ export default function Privacy() {
   return (
     <article className="mx-auto max-w-3xl px-6 pb-28 pt-28 text-espresso sm:px-10 sm:pt-36">
       <h1 className="font-display text-5xl leading-none tracking-tight sm:text-6xl">Privacy policy</h1>
-      <p className="mt-5 text-espresso/60">Last updated {UPDATED}</p>
+      <p className="mt-5 text-espresso/75">Last updated {UPDATED}</p>
       <div className="mt-12 space-y-10">
         {sections.map((s) => (
           <section key={s.h}>

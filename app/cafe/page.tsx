@@ -155,7 +155,7 @@ export default function Cafe() {
             <h1 className="font-display text-[clamp(2.8rem,7vw,6rem)] leading-[0.92] tracking-tight text-espresso">
               A pause worth
               <br />
-              <span className="italic text-espresso/45">staying for.</span>
+              <span className="italic text-espresso/60">staying for.</span>
             </h1>
             <p className="mt-6 max-w-lg leading-relaxed text-espresso/70 text-base sm:text-lg">
               Named for the single feather at the centre of our mark - the plume, held back, never the full fan.
@@ -262,7 +262,7 @@ export default function Cafe() {
                 {/* Category Header */}
                 <div className="flex items-end gap-5 pb-1">
                   <div>
-                    <p className="label text-[0.55rem] tracking-[0.3em] text-espresso/30 uppercase mb-1">Menu</p>
+                    <p className="label text-[0.55rem] tracking-[0.3em] text-espresso/70 uppercase mb-1">Menu</p>
                     <h2 className="font-display text-3xl sm:text-4xl text-espresso tracking-tight leading-none">
                       {catName}
                     </h2>
@@ -270,7 +270,7 @@ export default function Cafe() {
                   <div className="flex-1 pb-1.5">
                     <div className="h-px bg-gradient-to-r from-espresso/12 via-brass/20 to-transparent" />
                   </div>
-                  <p className="label text-[0.55rem] tracking-[0.2em] text-espresso/25 pb-1.5 shrink-0">{items.length} items</p>
+                  <p className="label text-[0.55rem] tracking-[0.2em] text-espresso/70 pb-1.5 shrink-0">{items.length} items</p>
                 </div>
 
                 {/* Items grid / mobile horizontal scroll */}
@@ -350,7 +350,7 @@ export default function Cafe() {
           <p className="font-display text-2xl italic leading-relaxed text-espresso/70">
             "Take the afternoon. We'll take care of the rest."
           </p>
-          <p className="label tracking-[0.25em] text-[0.62rem] text-espresso/30 mt-4">
+          <p className="label tracking-[0.25em] text-[0.62rem] text-espresso/70 mt-4">
             THE ATELIER HOUSE EXPERIENCE
           </p>
         </div>

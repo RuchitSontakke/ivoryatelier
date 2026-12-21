@@ -77,7 +77,7 @@ export function ServicesCarousel({ services }: { services: Service[] }) {
       </button>
 
       {/* Mobile Swipe Indicator */}
-      <div className="md:hidden flex items-center justify-end gap-2 mb-3 pr-6 text-espresso/40">
+      <div className="md:hidden flex items-center justify-end gap-2 mb-3 pr-6 text-espresso/70">
         <span className="text-[0.65rem] uppercase tracking-widest font-display">Swipe to explore</span>
         <span className="text-sm">→</span>
       </div>

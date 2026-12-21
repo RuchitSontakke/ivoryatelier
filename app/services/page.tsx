@@ -673,14 +673,14 @@ export default function Services() {
                 </div>
 
                 <div className="mt-8 flex items-center justify-between border-t border-espresso/10 pt-5">
-                  <p className="text-[0.8rem] text-espresso/40 italic">
+                  <p className="text-[0.8rem] text-espresso/70 italic">
                     Showing signature {sec.category.toLowerCase()} rituals.
                   </p>
                   <a
                     href="/Ivory%20Atelier%20Menu.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[0.8rem] tracking-wider uppercase text-espresso/60 hover:text-brass transition-colors group flex items-center gap-2"
+                    className="text-[0.8rem] tracking-wider uppercase text-espresso/75 hover:text-brass transition-colors group flex items-center gap-2"
                   >
                     Explore full menu
                     <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
@@ -712,7 +712,7 @@ export default function Services() {
               Take the afternoon.{" "}
               <span className="italic text-brass">We'll take care of the rest.</span>
             </h2>
-            <p className="mt-4 text-espresso/50 max-w-md leading-relaxed">
+            <p className="mt-4 text-espresso/70 max-w-md leading-relaxed">
               Not sure what you need? Book an appointment and we'll start with a consultation.
             </p>
           </div>
