@@ -3,10 +3,10 @@ export const origin = "https://ivoryatelierbeauty.com";
 export const guides = [
   {
     slug: "hair-salon-juhu",
-    title: "Hair salon in Juhu",
+    title: "Haircuts & hair salon in Juhu",
     image: "/images/services-hair.jpg",
     intro:
-      "A cut that works with the way you wear your hair. Tell your stylist how you part it, how it dries naturally and how much time you have in the morning.",
+      "Book a haircut in Juhu, Mumbai, at Ivory Atelier. Our stylists offer women’s, men’s and children’s haircuts, styling and blow-dries with a personal consultation.",
     options: [
       ["Women’s haircut and styling", "From ₹2,000"],
       ["Men’s haircut and styling", "From ₹1,500"],
@@ -24,10 +24,10 @@ export const guides = [
   },
   {
     slug: "balayage-juhu",
-    title: "Balayage in Juhu",
+    title: "Hair colour & balayage in Juhu",
     image: "/Services/hair%20color.jpeg",
     intro:
-      "Soft ribbons of colour or a bright frame around your face? Your colourist paints highlights by hand, placing the lightest pieces where they’ll catch the light as your hair moves.",
+      "Explore hair colour in Juhu, Mumbai: balayage, highlights, global colour, root touch-ups and toners for women and men. Book a consultation at Ivory Atelier.",
     options: [
       ["Women’s balayage", "From ₹9,000"],
       ["Men’s balayage", "From ₹5,000"],
@@ -52,7 +52,7 @@ export const guides = [
     title: "Japanese Head Spa in Mumbai",
     image: "/images/signature-2.webp",
     intro:
-      "Settle into a quiet ritual in Juhu. We start with an AI-assisted scalp analysis, then follow with a deep cleanse, head massage, steam and a hydrating face mask.",
+      "Experience Japanese Head Spa in Juhu, Mumbai, at Ivory Atelier, with AI-assisted scalp analysis, deep cleansing, head massage, steam and a hydrating face mask.",
     options: [
       ["Japanese Head Spa", "₹5,500"],
       ["Optional styled blow-dry", "From ₹1,500"],
@@ -70,7 +70,7 @@ export const guides = [
     title: "Korean hair spa in Mumbai",
     image: "/Services/korean%20hair%20treatment.jpeg",
     intro:
-      "Our Korean scalp treatments in Juhu start with a close look at your roots. We use AI-assisted analysis to guide your choice of care for dryness, excess oil, flaking or hair fall.",
+      "Discover Korean hair spa in Juhu, Mumbai, with AI-assisted scalp analysis and personalised scalp care. Explore express treatments and Korean Glass Hair.",
     options: [
       ["Targeted scalp treatment for women", "₹5,000"],
       ["Targeted scalp treatment for men", "₹4,000"],
@@ -88,10 +88,10 @@ export const guides = [
   },
   {
     slug: "luxury-nail-salon-juhu",
-    title: "Luxury nail salon in Juhu",
+    title: "Luxury nail salon & pedicures in Juhu",
     image: "/images/services-nails.jpg",
     intro:
-      "From a short, neat manicure to a full set of extensions, start with the shape and length you want. Choose a sheer finish, French tips or individual accents with your nail artist.",
+      "Book a manicure or pedicure in Juhu, Mumbai, at Ivory Atelier. Choose classic and spa pedicures, gel polish, nail art and gel or acrylic extensions.",
     options: [
       ["Classic manicure", "₹1,200"],
       ["Classic pedicure", "₹1,500"],
@@ -115,7 +115,7 @@ export const guides = [
     title: "Kérastase salon in Juhu",
     image: "/images/signature-3.jpeg",
     intro:
-      "Talk to our team about a Kérastase ritual at Ivory Atelier. Tell us how your hair feels after washing, where it tangles and what you would like to change about the finish.",
+      "Discover personalised Kérastase hair rituals at Ivory Atelier in Juhu, Mumbai. Consult our team about hair care for your texture, colour and styling needs.",
     options: [],
     question: "What should I share before booking?",
     advice:
@@ -126,10 +126,10 @@ export const guides = [
   },
   {
     slug: "luxury-facials-juhu",
-    title: "Luxury facials in Juhu",
+    title: "HydraFacial & luxury facials in Juhu",
     image: "/Services/facial.jpeg",
     intro:
-      "Choose a short cleansing ritual or spend 90 minutes with us for the Ivory Signature Facial. Our team uses skin analysis to help you choose a facial suited to your skin and your schedule.",
+      "Book a HydraFacial in Juhu, Mumbai, at Ivory Atelier. Explore AI-guided facials, hydration rituals, the Ivory Signature Facial and red light therapy.",
     options: [
       ["Purity Ritual · 30 min", "₹4,000"],
       ["City Life Hydration", "₹7,000"],
@@ -153,7 +153,7 @@ export const guides = [
     title: "Bridal makeup in Juhu",
     image: "/images/services-bridal.jpg",
     intro:
-      "Get ready at Ivory Atelier or have our team come to your wedding venue. Both bridal options include hair and makeup. Share your outfit, jewellery and preferred finish as you plan your look.",
+      "Plan bridal hair and makeup in Juhu, Mumbai, with Ivory Atelier. Explore in-salon or at-venue bridal styling, pre-bridal packages and occasion makeup.",
     options: [
       ["Bridal hair and makeup at the salon", "₹25,000"],
       ["Bridal hair and makeup at your venue", "₹60,000"],
