@@ -47,7 +47,7 @@ export default function Story() {
             <div className="flex justify-between items-center">
               <p className="label text-ivory/70 tracking-[0.35em] text-[0.5rem]">VOL. I</p>
               <div className="h-px flex-1 bg-ivory/20 mx-6" />
-              <p className="label text-ivory/70 tracking-[0.35em] text-[0.5rem]">JUHU · MUMBAI · 2024</p>
+              <p className="label text-ivory/70 tracking-[0.35em] text-[0.5rem]">JUHU · MUMBAI · 2026</p>
             </div>
           </div>
 

@@ -21,11 +21,11 @@ const CAFE_MENU: Record<string, CafeItem[]> = {
   Coffee: [
     { n: "Espresso Shot", d: "Strong and bold single shot", img: "/images/cafe/ESPRESSO SHOT.png" },
     { n: "Espresso Shot With Soda", d: "", img: "/images/cafe/esspresso shot with soda.png" },
-    { n: "Americano", d: "Espresso topped with hot water", img: "/images/cafe/AMERICANO.png" },
-    { n: "Cappuccino", d: "Espresso with steamed milk and foamed milk", img: "/images/cafe/CAPPUCCINO.png" },
+    { n: "Americano", d: "Espresso topped with hot water", img: "/images/cafe/americano.png" },
+    { n: "Cappuccino", d: "Espresso with steamed milk and foamed milk", img: "/images/cafe/cappuccino.png" },
     { n: "Flat White", d: "Smooth espresso with microfoam milk", img: "/images/cafe/FLAT WHITE.png" },
     { n: "Caffè Latte", d: "Espresso with steamed milk", img: "/images/cafe/CAFFÈ LATTE.png" },
-    { n: "Mocha", d: "Espresso with chocolate and steamed milk", img: "/images/cafe/MOCHA.png" },
+    { n: "Mocha", d: "Espresso with chocolate and steamed milk", img: "/images/cafe/mocha.png" },
     { n: "Iced Coffee", d: "Classic cold coffee", img: "/images/cafe/Iced coffee.png" },
   ],
   Tea: [

@@ -42,9 +42,18 @@ export function Footer() {
             <div>
               <h4 className="label text-brass">Craft</h4>
               <ul className="mt-5 space-y-3 text-ivory/75">
-                <li><Link href="/services/hair-salon-juhu" className="hover:text-brass">Hair</Link></li>
-                <li><Link href="/services/luxury-nail-salon-juhu" className="hover:text-brass">Nails</Link></li>
-                <li><Link href="/services/luxury-facials-juhu" className="hover:text-brass">Beauty</Link></li>
+                {[
+                  ["/services/hair-salon-juhu", "Hair salon"],
+                  ["/services/balayage-juhu", "Balayage & colour"],
+                  ["/services/japanese-head-spa-mumbai", "Japanese head spa"],
+                  ["/services/korean-hair-spa-mumbai", "Korean hair spa"],
+                  ["/services/kerastase-salon-juhu", "Kérastase rituals"],
+                  ["/services/luxury-nail-salon-juhu", "Nails"],
+                  ["/services/luxury-facials-juhu", "Facials"],
+                  ["/services/bridal-makeup-juhu", "Bridal make-up"],
+                ].map(([href, label]) => (
+                  <li key={href}><Link href={href} className="hover:text-brass">{label}</Link></li>
+                ))}
                 <li><a href="https://dingg.app/booking/ivory-atelier-juhu" target="_blank" rel="noopener noreferrer" className="hover:text-brass">Book an appointment</a></li>
               </ul>
             </div>

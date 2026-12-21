@@ -38,7 +38,7 @@ export function HeroCarousel() {
   }, [allImages.length]);
 
   return (
-    <figure className="relative order-2 lg:order-2 mt-8 lg:mt-0 lg:pl-8 w-full max-w-[400px] lg:max-w-none mx-auto animate-fade-in [animation-delay:800ms]">
+    <figure className="relative order-2 lg:order-2 mt-8 lg:mt-0 lg:pl-8 w-full max-w-[400px] lg:max-w-none mx-auto">
       <div className="relative overflow-hidden rounded-t-[200px] lg:rounded-t-[280px] rounded-b-sm bg-sand/40 shadow-2xl group">
         {allImages.map((src, idx) => {
           const isActive = idx === currentIndex;
@@ -55,6 +55,10 @@ export function HeroCarousel() {
               key={src}
               src={src}
               alt={isActive ? (HERO_ALTS[src] ?? "Inside Ivory Atelier, Juhu") : ""}
+              // The first photo is the main thing people see on arrival: load it first.
+              fetchPriority={idx === 0 ? "high" : "low"}
+              loading={idx === 0 ? "eager" : "lazy"}
+              decoding="async"
               width={1600}
               height={1920}
               className={`absolute inset-0 w-full aspect-[3/4] lg:max-h-[82vh] object-cover contrast-[1.05] sepia-[0.05] brightness-[0.98] group-hover:sepia-0 group-hover:brightness-100 group-hover:scale-[1.02] transition-all duration-[1500ms] ease-out ${zIndex} ${opacity}`}
