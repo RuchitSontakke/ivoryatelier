@@ -84,6 +84,11 @@
   --sand: #D3C4A8;
   --sage: #8B8770;
   --brass: #A88A56;
+  /* Gold for text: the brand brass fails contrast as small text, so text uses
+     a deeper gold on light grounds and a lighter gold on dark grounds (WCAG AA 4.5:1). */
+  --brass-ink: #79643E;   /* 4.6:1 on ivory, 5.3:1 on alabaster */
+  --brass-light: #B09464; /* 5.1:1 on espresso, 5.7:1 on ink */
+  --brass-display: #91774A; /* large headings: 3.5:1 on ivory (large text needs 3:1) */
   --ink: #221F1B;
 
   /* Semantic mapping — Ivory ground, Espresso ink */
@@ -252,4 +257,25 @@
 
 .gradient-espresso {
   background: linear-gradient(145deg, var(--espresso) 0%, var(--ink) 100%);
+}
+
+/* Gold text contrast. Tailwind's text-brass utilities read --brass (via @theme inline), so
+   re-pointing that variable on gold-text elements darkens the text (and any
+   brass border on the same element) without touching decorative lines/fills. */
+[class*="text-brass"] {
+  --brass: var(--brass-ink);
+}
+/* Large heading text only needs 3:1, so it keeps a gold closer to the brand brass. */
+:is(h1, h2):not(.label) [class*="text-brass"],
+:is(h1, h2):not(.label)[class*="text-brass"] {
+  --brass: var(--brass-display);
+}
+/* Dark grounds win over the heading rule (:root raises specificity). */
+:root :is(.bg-espresso, .bg-ink, .gradient-espresso, [data-ground="dark"]) [class*="text-brass"],
+:root :is(.bg-espresso, .bg-ink, .gradient-espresso, [data-ground="dark"])[class*="text-brass"] {
+  --brass: var(--brass-light);
+}
+/* The wordmark is the logo (exempt from contrast rules): keep the brand brass. */
+:root [data-brand="wordmark"] {
+  --brass: #A88A56;
 }

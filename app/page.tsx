@@ -393,6 +393,7 @@ export default function Home() {
             href={MAPS_URL}
             target="_blank"
             rel="noopener noreferrer"
+            data-ground="dark"
             className="mt-10 md:mt-14 flex flex-col items-center gap-2 text-center text-ivory/90 hover:text-ivory transition-colors"
           >
             <span className="font-display italic text-3xl md:text-4xl tracking-wide drop-shadow-md">

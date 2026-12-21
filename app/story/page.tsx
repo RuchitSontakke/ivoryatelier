@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import spaceImg from "@/assets/space.jpg";
 import { Plume } from "@/components/site/Plume";
 
@@ -31,11 +32,14 @@ export default function Story() {
         <div className="relative w-full h-[calc(100vh-104px)] min-h-[640px] overflow-hidden">
 
           {/* Background Image — let it breathe */}
-          <img
+          <Image
             src="/images/facade.webp"
             alt="The white facade and arched wooden doorway of Ivory Atelier in JVPD Scheme, Juhu"
-            fetchPriority="high"
-            className="absolute inset-0 w-full h-full object-cover object-[center_15%] contrast-[1.1] brightness-[0.75]"
+            fill
+            priority
+            sizes="100vw"
+            quality={70}
+            className="object-cover object-[center_15%] contrast-[1.1] brightness-[0.75]"
           />
 
           {/* Very subtle edge vignettes only — don't touch the centre */}
@@ -138,12 +142,13 @@ export default function Story() {
           {/* Right Column: Image */}
           <div className="order-1 md:order-2 md:col-span-5 md:col-start-8 mb-10 md:mb-0">
             <figure className="relative w-full h-[40vh] md:h-auto aspect-square md:aspect-[7/8] rounded-sm overflow-hidden group md:shadow-[0_20px_40px_-15px_rgba(51,38,29,0.25)]">
-              <img
+              <Image
                 src="/images/story/club-3.jpg"
                 alt="The nail bar at Ivory Atelier with tan leather chairs and warm lighting"
-                loading="lazy"
-                decoding="async"
-                className="absolute inset-0 w-full h-full object-cover contrast-[1.05] sepia-[0.1] brightness-[0.95] transition-transform duration-[2000ms] ease-out group-hover:scale-[1.02]"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                quality={70}
+                className="object-cover contrast-[1.05] sepia-[0.1] brightness-[0.95] transition-transform duration-[2000ms] ease-out group-hover:scale-[1.02]"
               />
               <div className="absolute inset-0 bg-espresso/5 mix-blend-multiply pointer-events-none"></div>
             </figure>
@@ -227,13 +232,14 @@ export default function Story() {
       <section className="mx-auto max-w-[1600px] px-5 pb-20 sm:px-10 sm:pb-32">
         <figure className="relative w-full aspect-[4/3] sm:aspect-[21/9] rounded-sm overflow-hidden shadow-xl bg-espresso">
           {CLUB_IMAGES.map((src, idx) => (
-            <img
+            <Image
               key={src}
               src={src}
               alt={idx === currentImg ? `Inside Ivory Atelier, photo ${idx + 1} of ${CLUB_IMAGES.length}` : ""}
-              loading="lazy"
-              decoding="async"
-              className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${idx === currentImg ? "opacity-100" : "opacity-0"}`}
+              fill
+              sizes="(max-width: 1400px) 100vw, 1400px"
+              quality={70}
+              className={`object-cover transition-opacity duration-1000 ease-in-out ${idx === currentImg ? "opacity-100" : "opacity-0"}`}
             />
           ))}
           <div className="absolute inset-0 bg-espresso/10 mix-blend-multiply pointer-events-none"></div>
