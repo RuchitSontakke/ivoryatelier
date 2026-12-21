@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { Plume } from "@/components/site/Plume";
 
 const acts = [
@@ -60,11 +61,15 @@ export default function Journey() {
   const CarouselInner = () => (
     <>
       {HOUR_IMAGES.map((src, idx) => (
-        <img
+        <Image
           key={src}
           src={src}
           alt={idx === currentImg ? HOUR_ALTS[idx] : ""}
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${idx === currentImg ? "opacity-100" : "opacity-0"}`}
+          fill
+          sizes="(max-width: 1024px) 100vw, 40vw"
+          quality={70}
+          loading={idx === 0 ? "eager" : "lazy"}
+          className={`object-cover transition-opacity duration-1000 ease-in-out ${idx === currentImg ? "opacity-100" : "opacity-0"}`}
         />
       ))}
       <div className="absolute inset-0 bg-espresso/5 mix-blend-multiply pointer-events-none"></div>

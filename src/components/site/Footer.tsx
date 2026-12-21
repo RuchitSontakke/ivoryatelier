@@ -29,7 +29,7 @@ export function Footer() {
           {/* The House + Craft: side by side on mobile */}
           <div className="grid grid-cols-2 gap-8 md:contents">
             <div>
-              <h4 className="label text-brass">The House</h4>
+              <h2 className="label text-brass">The House</h2>
               <ul className="mt-5 space-y-3 text-ivory/75">
                 <li><Link href="/" className="hover:text-brass">Home</Link></li>
                 <li><Link href="/story" className="hover:text-brass">The Story</Link></li>
@@ -40,7 +40,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="label text-brass">Craft</h4>
+              <h2 className="label text-brass">Craft</h2>
               <ul className="mt-5 space-y-3 text-ivory/75">
                 {[
                   ["/services/hair-salon-juhu", "Hair salon"],
@@ -60,7 +60,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="label text-brass">Address</h4>
+            <h2 className="label text-brass">Address</h2>
             <address className="mt-5 space-y-1 not-italic text-ivory/75">
               <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="block hover:text-brass transition-colors">
                 {ADDRESS_LINES.map((line) => <p key={line}>{line}</p>)}

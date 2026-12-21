@@ -66,7 +66,7 @@ export function Nav() {
             className="h-12 w-auto object-contain -ml-1 sm:h-16"
           />
           <span className="flex flex-col leading-none">
-            <span className="font-display text-base tracking-[0.3em] uppercase text-brass font-semibold sm:text-xl sm:tracking-[0.36em]">
+            <span data-brand="wordmark" className="font-display text-base tracking-[0.3em] uppercase text-brass font-semibold sm:text-xl sm:tracking-[0.36em]">
               Ivory Atelier
             </span>
             <span className="mt-1 text-[0.52rem] tracking-[0.2em] uppercase font-sans font-normal text-espresso/60 sm:mt-1.5 sm:text-[0.6rem] sm:tracking-[0.22em]">
