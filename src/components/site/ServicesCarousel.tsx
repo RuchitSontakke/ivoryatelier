@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useRef, useState, useEffect } from "react";
 import { Plume } from "@/components/site/Plume";
 
@@ -13,6 +15,7 @@ type Service = {
   img: any;
   cta: string;
   ctaLink: string;
+  href?: string;
 };
 
 export function ServicesCarousel({ services }: { services: Service[] }) {
@@ -88,7 +91,7 @@ export function ServicesCarousel({ services }: { services: Service[] }) {
         {services.map((s) => (
           <article
             key={s.title}
-            className="group flex flex-col w-[82vw] sm:w-[50vw] md:w-[calc(33.333%-14px)] shrink-0 snap-start bg-white rounded-lg border border-espresso/5 shadow-sm hover:shadow-md transition-all duration-500"
+            className="group relative flex flex-col w-[82vw] sm:w-[50vw] md:w-[calc(33.333%-14px)] shrink-0 snap-start bg-white rounded-lg border border-espresso/5 shadow-sm hover:shadow-md transition-all duration-500"
           >
             <div className="flex flex-col h-full">
               <div className="relative overflow-hidden rounded-t-lg">
@@ -101,7 +104,7 @@ export function ServicesCarousel({ services }: { services: Service[] }) {
               
               <div className="p-5 md:p-6 flex flex-col flex-1">
                 <div className="flex items-baseline mb-2">
-                  <h3 className="font-display text-2xl text-espresso tracking-tight">{s.title}</h3>
+                  <h3 className="font-display text-2xl text-espresso tracking-tight">{s.href ? <Link href={s.href} className="hover:text-brass transition-colors after:absolute after:inset-0">{s.title}</Link> : s.title}</h3>
                 </div>
                 
                 {s.price && (

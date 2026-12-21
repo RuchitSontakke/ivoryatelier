@@ -23,6 +23,7 @@ const services = [
   {
     tag: "01",
     title: "Hair",
+    href: "/services/hair-salon-juhu",
     alt: "Long, glossy brown waves after a cut and blow-dry",
     price: "Cuts from ₹1,500",
     body: "Cut, colour and care in generous time - a considered consultation, a proper wash, and hands that know their work. Editorial finishes, natural weight, dimension that reads like light.",
@@ -34,6 +35,7 @@ const services = [
   {
     tag: "02",
     title: "Nails",
+    href: "/services/luxury-nail-salon-juhu",
     alt: "A dark, almond-shaped gel manicure",
     price: "Manicures from ₹1,200",
     body: "The classical manicure - soaked, shaped, buffed, and finished in colours drawn from the palette. Nothing bright, nothing hurried. Everything considered.",
@@ -45,6 +47,7 @@ const services = [
   {
     tag: "03",
     title: "Beauty",
+    href: "/services/luxury-facials-juhu",
     alt: "Glowing, dewy skin after a facial",
     price: "Facials from ₹4,000",
     body: "AI-guided facials, brows and finishing - quiet science, warm hands, and time enough to be still. Honest products made to last.",
@@ -56,6 +59,7 @@ const services = [
   {
     tag: "04",
     title: "Bridal",
+    href: "/services/bridal-makeup-juhu",
     alt: "A bride in a veil with soft, natural bridal make-up",
     price: "Bridal hair & make-up from ₹25,000",
     body: "For the day itself. Bridal hair and make-up, at the salon or at your venue, alongside a Pre-Bridal Package built around the two months before.",
@@ -81,14 +85,14 @@ export default function Home() {
       <section className="relative isolate flex flex-col justify-center overflow-hidden min-h-[100dvh] pt-28 sm:pt-32 pb-10">
         <div className="mx-auto w-full max-w-[1400px] flex flex-col lg:grid gap-12 px-5 sm:px-10 lg:grid-cols-[1.1fr_1fr] lg:gap-20 lg:items-center">
           <div className="flex flex-col justify-center items-center text-center lg:items-start lg:text-left order-1 lg:order-1">
-            <h1 className="font-display text-5xl sm:text-6xl lg:text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] tracking-[-0.02em] text-espresso animate-fade-up [animation-delay:200ms]">
+            <h1 className="font-display text-5xl sm:text-6xl lg:text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] tracking-[-0.02em] text-espresso">
               IVORY ATELIER <br className="hidden lg:block" />
               <span className="italic text-brass">Where Juhu comes to be beautiful.</span>
             </h1>
-            <p className="mt-6 md:mt-8 max-w-xl text-base leading-relaxed text-espresso/75 sm:text-xl animate-fade-up [animation-delay:400ms]">
+            <p className="mt-6 md:mt-8 max-w-xl text-base leading-relaxed text-espresso/75 sm:text-xl">
               Your unisex hair and beauty salon in JVPD Scheme, Juhu. Discover haircuts for women and men, hair colour and balayage, nails, facials and head spa rituals, all with the unhurried care of Ivory Atelier.
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start w-full sm:w-auto gap-6 lg:gap-6 animate-fade-up [animation-delay:600ms]">
+            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start w-full sm:w-auto gap-6 lg:gap-6">
               <a
                 href="https://dingg.app/booking/ivory-atelier-juhu"
                 className="group/btn relative inline-flex w-full sm:w-auto justify-center items-center gap-4 md:gap-6 rounded-none bg-espresso px-8 py-5 text-ivory transition-all duration-500 hover:bg-ink hover:text-brass shadow-lg hover:shadow-[0_10px_30px_-10px_rgba(168,138,86,0.2)] border border-transparent hover:border-brass/30"
@@ -112,7 +116,7 @@ export default function Home() {
               <span className="lg:hidden">{HOURS_LONG}</span>
             </div>
 
-            <dl className="mt-10 md:mt-16 hidden lg:grid max-w-md grid-cols-3 gap-4 md:gap-6 border-t border-espresso/15 pt-6 md:pt-8 animate-fade-up [animation-delay:800ms]">
+            <dl className="mt-10 md:mt-16 hidden lg:grid max-w-md grid-cols-3 gap-4 md:gap-6 border-t border-espresso/15 pt-6 md:pt-8">
               <div>
                 <dt className="label text-espresso/50">Hours</dt>
                 <dd className="mt-1 md:mt-2 font-display text-lg md:text-xl text-espresso">{HOURS_SHORT}</dd>
@@ -283,24 +287,29 @@ export default function Home() {
             {[
               {
                 title: "Korean Glass Hair Treatment",
+                href: "/services/korean-hair-spa-mumbai",
                 body: "The ultra-sleek, mirror-like finish inspired by Korean beauty - cuticles sealed, shine amplified, frizz gone.",
               },
               {
                 title: "AI-Powered Japanese Head Spa",
+                href: "/services/japanese-head-spa-mumbai",
                 body: "A scalp-wellness ritual guided by AI analysis - deep cleansing, therapeutic massage, steam, and a hydrating face mask.",
               },
               {
                 title: "AI-Powered Korean Scalp Treatments",
+                href: "/services/korean-hair-spa-mumbai",
                 body: "Personalised scalp therapy - for dryness, oiliness, dandruff or hair fall - built from your own scalp analysis.",
               },
               {
                 title: "Peptide Hair Repair Treatment",
+                href: "/services",
                 body: "An intensive peptide-infused ritual that rebuilds weakened strands from within.",
               },
             ].map((r) => (
-              <div
+              <Link
                 key={r.title}
-                className="group flex flex-col gap-3 px-8 py-8 md:px-12 md:py-10 cursor-default hover:bg-sand/30 transition-colors duration-500"
+                href={r.href}
+                className="group flex flex-col gap-3 px-8 py-8 md:px-12 md:py-10 hover:bg-sand/30 transition-colors duration-500"
               >
                 <h3 className="font-display text-2xl leading-snug tracking-tight text-espresso group-hover:text-brass transition-colors duration-500 sm:text-3xl">
                   {r.title}
@@ -308,7 +317,8 @@ export default function Home() {
                 <p className="text-espresso/55 leading-relaxed text-sm sm:text-base">
                   {r.body}
                 </p>
-              </div>
+                <span className="label text-espresso/60 group-hover:text-brass transition-colors">Learn more →</span>
+              </Link>
             ))}
           </div>
 
