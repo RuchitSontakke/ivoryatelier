@@ -21,7 +21,7 @@ export function Footer() {
             <p className="mt-6 max-w-sm font-display text-3xl leading-tight text-ivory/85">
               A quieter kind of&nbsp;beautiful.
             </p>
-            <p className="label mt-4 text-ivory/45">
+            <p className="label mt-4 text-ivory/60">
               आयवरी एटेलियर · हेयर | नेल्स | ब्यूटी
             </p>
           </div>
@@ -74,11 +74,11 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-20 flex flex-col items-start justify-between gap-4 border-t border-ivory/10 pt-8 sm:flex-row sm:items-center">
-          <p className="label text-ivory/45">
+        <div className="mt-20 flex flex-col items-start justify-between gap-4 border-t border-ivory/10 pt-8 pb-20 sm:flex-row sm:items-center sm:pb-24">
+          <p className="label text-ivory/60">
             © 2026 Ivory Atelier · <Link href="/privacy" className="hover:text-brass transition-colors">Privacy policy</Link>
           </p>
-          <p className="label text-ivory/45">
+          <p className="label text-ivory/60">
             Held to calm, craft &amp; warmth.
           </p>
         </div>

@@ -125,15 +125,15 @@ export default function Story() {
               <div className="pt-6 space-y-5 border-t border-espresso/10 mt-8">
                 <div>
                   <p className="font-display text-xl text-espresso mb-0.5">Purpose</p>
-                  <p className="italic leading-relaxed text-sm text-espresso/60">"To make the care of oneself feel like a return, not a routine - a quiet hour that gives people back to themselves."</p>
+                  <p className="italic leading-relaxed text-sm text-espresso/75">"To make the care of oneself feel like a return, not a routine - a quiet hour that gives people back to themselves."</p>
                 </div>
                 <div>
                   <p className="font-display text-xl text-espresso mb-0.5">Mission</p>
-                  <p className="italic leading-relaxed text-sm text-espresso/60">"We practise hair, skin and nail work as craft, and hospitality as an art - under one calm roof, with a café at its heart."</p>
+                  <p className="italic leading-relaxed text-sm text-espresso/75">"We practise hair, skin and nail work as craft, and hospitality as an art - under one calm roof, with a café at its heart."</p>
                 </div>
                 <div>
                   <p className="font-display text-xl text-espresso mb-0.5">Vision</p>
-                  <p className="italic leading-relaxed text-sm text-espresso/60">"To become the most gracious address in the city for beauty - spoken of the way people speak of a beloved hotel."</p>
+                  <p className="italic leading-relaxed text-sm text-espresso/75">"To become the most gracious address in the city for beauty - spoken of the way people speak of a beloved hotel."</p>
                 </div>
               </div>
             </div>
@@ -220,7 +220,7 @@ export default function Story() {
               ].map((x) => (
                 <div key={x.h} className="group md:border-l border-espresso/10 md:pl-6 hover:border-espresso/30 transition-colors">
                   <p className="font-display text-4xl md:text-3xl text-espresso group-hover:text-brass transition-colors">{x.h}</p>
-                  <p className="label mt-3 md:mt-4 text-espresso/50 tracking-[0.2em]">{x.p}</p>
+                  <p className="label mt-3 md:mt-4 text-espresso/70 tracking-[0.2em]">{x.p}</p>
                 </div>
               ))}
             </div>

@@ -76,7 +76,7 @@ export function HeroCarousel() {
         <div className="absolute inset-0 bg-gradient-to-t from-espresso/40 to-transparent mix-blend-multiply opacity-40 pointer-events-none transition-opacity duration-1000 z-20"></div>
         <Plume className="pointer-events-none absolute left-6 top-6 lg:left-8 lg:top-8 h-10 w-10 text-brass/90 mix-blend-screen z-20" />
       </div>
-      <figcaption className="label mt-3 md:mt-4 text-espresso/50 text-right md:text-left">
+      <figcaption className="label mt-3 md:mt-4 text-espresso/70 text-right md:text-left">
         Not just a salon. A ritual.
       </figcaption>
     </figure>

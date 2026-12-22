@@ -95,7 +95,7 @@ export default function Journey() {
           <h1 className="mt-8 font-display text-[clamp(2.8rem,7vw,6rem)] leading-[0.92] tracking-tight text-espresso">
             The unhurried
             <br />
-            <span className="italic text-espresso/45">hour.</span>
+            <span className="italic text-espresso/60">hour.</span>
           </h1>
           <div className="mt-10 flex items-center gap-6">
             <div className="hairline w-16" />

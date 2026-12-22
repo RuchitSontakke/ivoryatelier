@@ -125,7 +125,7 @@ export function TestimonialsSlider() {
               {t.text}
             </blockquote>
 
-            <p className="mt-auto pt-6 label text-[0.6rem] tracking-[0.25em] text-espresso/45">Google review</p>
+            <p className="mt-auto pt-6 label text-[0.6rem] tracking-[0.25em] text-espresso/70">Google review</p>
           </article>
         ))}
       </div>

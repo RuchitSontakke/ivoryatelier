@@ -296,12 +296,12 @@ export default function Home() {
               <span className="italic text-espresso/60">Four rituals guests return for.</span>
             </h2>
             <div className="mt-12 h-px w-12 bg-brass/40" />
-            <p className="mt-8 text-espresso/55 leading-relaxed max-w-xs">
+            <p className="mt-8 text-espresso/70 leading-relaxed max-w-xs">
               Signature rituals built on AI precision and Korean craft - each one a reason guests return.
             </p>
             <Link
               href="/services"
-              className="label mt-10 inline-block border-b border-espresso/30 pb-1.5 text-espresso/60 hover:border-brass hover:text-brass transition-colors tracking-[0.25em]"
+              className="label mt-10 inline-block border-b border-espresso/30 pb-1.5 text-espresso/70 hover:border-brass hover:text-brass transition-colors tracking-[0.25em]"
             >
               Discover the rituals →
             </Link>
@@ -339,10 +339,10 @@ export default function Home() {
                 <h3 className="font-display text-2xl leading-snug tracking-tight text-espresso group-hover:text-brass transition-colors duration-500 sm:text-3xl">
                   {r.title}
                 </h3>
-                <p className="text-espresso/55 leading-relaxed text-sm sm:text-base">
+                <p className="text-espresso/70 leading-relaxed text-sm sm:text-base">
                   {r.body}
                 </p>
-                <span className="label text-espresso/60 group-hover:text-brass transition-colors">Learn more →</span>
+                <span className="label text-espresso/70 group-hover:text-brass transition-colors">Learn more →</span>
               </Link>
             ))}
           </div>
