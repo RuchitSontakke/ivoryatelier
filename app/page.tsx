@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -251,12 +252,11 @@ export default function Home() {
       <section className="flex flex-col justify-center gradient-espresso text-ivory">
         <div className="mx-auto grid max-w-[1400px] gap-14 px-5 py-12 sm:px-10 sm:py-16 md:grid-cols-[1fr_1.1fr] md:gap-20">
           <div className="relative">
-            <img
-              src={spaceImg.src}
+            <Image
+              src={spaceImg}
               alt="The Ivory Atelier lounge with a curved tan sofa, arched windows and styling stations"
-              width={1600}
-              height={1100}
-              loading="lazy"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              quality={72}
               className="h-full min-h-[420px] w-full rounded-sm object-cover contrast-[1.05] sepia-[0.1] brightness-[0.95] hover:sepia-0 hover:brightness-100 transition-all duration-[1200ms] ease-out"
             />
           </div>
@@ -387,12 +387,13 @@ export default function Home() {
             </Link>
           </div>
           <figure className="order-1 md:order-2">
-            <img
+            <Image
               src="/images/pause.jpeg"
               alt="A cup of coffee in afternoon light at Plume Café"
               width={1400}
               height={1200}
-              loading="lazy"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              quality={72}
               className="w-full aspect-[7/6] rounded-sm object-cover contrast-[1.05] sepia-[0.05] brightness-[0.98] hover:sepia-0 hover:brightness-100 transition-all duration-[1200ms] ease-out"
             />
           </figure>
@@ -403,10 +404,14 @@ export default function Home() {
       <section className="relative flex flex-col items-center justify-center overflow-hidden py-20 sm:py-28 min-h-[500px] w-full">
         {/* Background Image with Blur */}
         <div className="absolute inset-0 z-0">
-          <img
-            src={serviceHair.src}
+          {/* Heavily blurred backdrop: a small, low-quality copy looks the same. */}
+          <Image
+            src={serviceHair}
             alt=""
-            className="w-full h-full object-cover brightness-[0.5] sepia-[0.2] blur-md scale-110"
+            fill
+            sizes="640px"
+            quality={40}
+            className="object-cover brightness-[0.5] sepia-[0.2] blur-md scale-110"
           />
           <div className="absolute inset-0 bg-espresso/60 mix-blend-multiply" />
         </div>

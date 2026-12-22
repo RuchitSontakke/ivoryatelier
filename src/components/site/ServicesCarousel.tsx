@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 import { useRef, useState, useEffect } from "react";
 import { Plume } from "@/components/site/Plume";
@@ -86,7 +87,7 @@ export function ServicesCarousel({ services }: { services: Service[] }) {
       <div
         ref={scrollRef}
         onScroll={checkScroll}
-        className="flex gap-5 overflow-x-auto snap-x snap-mandatory pb-12 px-5 md:px-0 scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
+        className="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-px-5 md:scroll-px-0 pb-12 px-5 md:px-0 scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
       >
         {services.map((s) => (
           <article
@@ -95,9 +96,13 @@ export function ServicesCarousel({ services }: { services: Service[] }) {
           >
             <div className="flex flex-col h-full">
               <div className="relative overflow-hidden rounded-t-lg">
-                <img
-                  src={typeof s.img === 'string' ? s.img : s.img.src}
+                <Image
+                  src={s.img}
                   alt={s.alt ?? s.title}
+                  width={1200}
+                  height={900}
+                  sizes="(max-width: 640px) 82vw, (max-width: 768px) 50vw, 33vw"
+                  quality={72}
                   className="aspect-[4/3] w-full object-cover object-[50%_25%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
