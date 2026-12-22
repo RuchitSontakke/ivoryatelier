@@ -531,53 +531,42 @@ export default function Services() {
     <>
       <ServiceDrawer service={selected} onClose={() => setSelected(null)} />
       {/* ── Hero ─────────────────────────────────────────────────────────────── */}
-      <section className="relative overflow-hidden pt-28 sm:pt-36 pb-16 sm:pb-20">
-        {/* Subtle background imagery */}
-        <div className="absolute inset-0 opacity-[0.06] pointer-events-none">
-          <Image
-            src={serviceHair}
-            alt=""
-            fill
-            sizes="100vw"
-            placeholder="blur"
-            quality={20}
-            className="object-cover object-top scale-110"
-            priority
-          />
-        </div>
-
-        <div className="relative mx-auto max-w-[1400px] px-5 sm:px-10 flex flex-col lg:flex-row lg:items-end justify-between gap-10">
+      <section className="relative bg-sand/20 pt-24 sm:pt-32 pb-10 sm:pb-14">
+        <div className="mx-auto max-w-[1400px] px-5 sm:px-10 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
           <div>
-            <p className="label text-brass tracking-[0.3em]">The Craft</p>
-            <h1 className="mt-4 font-display text-[clamp(2.6rem,7vw,5.5rem)] leading-[0.92] tracking-tight text-espresso">
-              Hair &amp; beauty salon
-              <br />
-              <span className="italic text-espresso/60">in Juhu.</span>
+            <p className="label text-espresso/75 tracking-[0.15em]">JVPD Scheme · Juhu, Mumbai</p>
+            <h1 className="mt-3 font-display text-[clamp(2.45rem,7vw,5.5rem)] leading-[0.98] tracking-tight text-espresso">
+              Hair &amp; beauty salon <span className="italic text-espresso/75">in Juhu.</span>
             </h1>
-            <p className="mt-5 text-espresso/55 max-w-xl leading-relaxed">
-              Discover Ivory Atelier, a unisex salon in JVPD Scheme, Juhu. Explore haircuts for women and men, hair colour, balayage, nails, facials and head spa rituals, with personalised care in an unhurried setting.
+            <p className="mt-4 text-espresso/80 max-w-xl leading-relaxed">
+              Looking for a salon near you? Visit Ivory Atelier, a luxury unisex salon in JVPD, Juhu for haircuts, colour, nails, facials and head spa rituals.
             </p>
+            <p className="mt-3 text-sm font-medium text-espresso/80">{HOURS_LONG} · Ground floor, 10th Road, JVPD Scheme</p>
           </div>
-
-          <div className="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-start gap-6 shrink-0 mt-2 lg:mt-0">
-            <a
-              href="https://dingg.app/booking/ivory-atelier-juhu"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center justify-center gap-3 bg-espresso text-ivory px-7 py-4 hover:bg-ink transition-colors duration-300"
-            >
-              <span className="font-display text-lg italic">Book an appointment</span>
+          <div className="flex flex-col gap-3 sm:max-w-md lg:min-w-[270px]">
+            <a href="https://dingg.app/booking/ivory-atelier-juhu" target="_blank" rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center bg-espresso text-ivory px-6 py-3 hover:bg-ink transition-colors">
+              <span className="font-display text-xl italic">Book an appointment</span>
             </a>
-            <a
-              href="/Ivory%20Atelier%20Menu.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group flex items-center gap-3 text-espresso hover:text-brass transition-colors duration-300 pb-1 border-b border-espresso/20 hover:border-brass"
-            >
-              <span className="label tracking-[0.15em] text-xs">View full catalogue (PDF)</span>
-              <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-            </a>
+            <div className="grid grid-cols-2 gap-2">
+              <a href="tel:+919920631414" className="min-h-12 flex items-center justify-center border border-espresso/30 px-3 text-sm font-medium text-espresso hover:bg-sand/50">Call salon</a>
+              <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="min-h-12 flex items-center justify-center border border-espresso/30 px-3 text-sm font-medium text-espresso hover:bg-sand/50">Get directions</a>
+            </div>
+            <a href="/Ivory%20Atelier%20Menu.pdf" target="_blank" rel="noopener noreferrer" className="py-2 text-center text-sm text-espresso underline underline-offset-4">View full price menu (PDF)</a>
           </div>
+        </div>
+        <div className="mx-auto max-w-[1400px] px-5 sm:px-10 mt-6 grid grid-cols-2 sm:grid-cols-4 gap-2">
+          {[
+            { label: "Women's haircut", price: "From ₹2,000", slug: "hair-salon-juhu" },
+            { label: "Men's haircut", price: "From ₹1,500", slug: "hair-salon-juhu" },
+            { label: "Manicure", price: "₹1,200", slug: "luxury-nail-salon-juhu" },
+            { label: "Gel nail extensions", price: "₹3,200", slug: "luxury-nail-salon-juhu" },
+          ].map(({ label, price, slug }) => (
+            <a key={label} href={"/services/" + slug} className="min-h-16 border border-espresso/15 bg-white/40 p-3 hover:border-brass transition-colors">
+              <span className="block text-sm text-espresso/80">{label}</span>
+              <span className="block font-display text-lg text-espresso">{price} <span aria-hidden="true">↗</span></span>
+            </a>
+          ))}
         </div>
       </section>
 
