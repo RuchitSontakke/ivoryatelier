@@ -140,6 +140,31 @@ export default function Home() {
         </div>
       </section>
 
+      {/* MEN'S GROOMING */}
+      <section id="mens-grooming" aria-labelledby="mens-grooming-title" className="border-y border-espresso/15 bg-ivory px-5 py-16 sm:px-10 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-2 md:gap-16">
+          <div>
+            <p className="label text-espresso/70">Men’s grooming · Juhu</p>
+            <h2 id="mens-grooming-title" className="mt-4 font-display text-4xl leading-tight text-espresso sm:text-5xl">Your cut. Your barber.<br /><span className="italic text-brass">Your time.</span></h2>
+            <p className="mt-6 max-w-xl leading-relaxed text-espresso/80">Meet Asif and Hanumesh, our barbers at Ivory Atelier in JVPD Scheme, Juhu. Visit for a men’s haircut, beard trim, beard shaping or shave, with time to discuss the finish you want.</p>
+            <p className="mt-4 text-sm leading-relaxed text-espresso/75">Choose Hair - Hair Cut or Hair - Mens Grooming in our online menu. After selecting your service, choose Asif or Hanumesh under Select Operator &amp; Time, subject to availability.</p>
+          </div>
+          <div className="border border-espresso/20 p-6 sm:p-8">
+            <h3 className="font-display text-2xl text-espresso">Men’s services</h3>
+            <dl className="mt-6 space-y-4 text-espresso/85">
+              <div className="flex justify-between gap-4 border-b border-espresso/10 pb-4"><dt>Men’s haircut</dt><dd className="whitespace-nowrap">From ₹1,500</dd></div>
+              <div className="flex justify-between gap-4 border-b border-espresso/10 pb-4"><dt>Beard trim · 15 minutes</dt><dd className="whitespace-nowrap">₹1,000</dd></div>
+              <div className="flex justify-between gap-4"><dt>Beard shaping &amp; shaving</dt><dd>Enquire for pricing</dd></div>
+            </dl>
+            <p className="mt-5 text-sm text-espresso/70">Haircut prices vary by stylist level. Confirm the final service price when booking.</p>
+            <div className="mt-7 flex flex-wrap gap-4">
+              <a href="https://dingg.app/booking/ivory-atelier-juhu/services" className="inline-flex items-center justify-center bg-espresso px-6 py-3 text-ivory transition-colors hover:bg-ink">Book men’s grooming →</a>
+              <a href="https://wa.me/919920631414?text=Hello%20Ivory%20Atelier%2C%20I%27d%20like%20to%20book%20men%27s%20grooming%20with%20Asif%20or%20Hanumesh." className="inline-flex items-center border-b border-espresso/40 py-3 text-espresso hover:text-brass">Ask for your barber on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FILM */}
       <section className="relative isolate flex h-[100dvh] flex-col items-center justify-center overflow-hidden gradient-espresso px-5 py-8 text-ivory sm:px-10 sm:py-10">
         {/* brass hairlines top & bottom */}
