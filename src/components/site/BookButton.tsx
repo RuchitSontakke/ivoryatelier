@@ -30,7 +30,7 @@ export function BookButton() {
         <Plume className={isCompact ? "h-3.5 w-3.5 sm:h-5 sm:w-5" : "h-5 w-5"} />
       </span>
       <span className="flex flex-col leading-tight">
-        <span className={`hidden sm:inline label text-brass/90 ${isCompact ? "text-[0.55rem] sm:text-[0.65rem] leading-[1]" : ""}`}>Open daily · 10 AM – 9 PM</span>
+        <span className={`hidden sm:inline label text-brass ${isCompact ? "text-[0.55rem] sm:text-[0.65rem] leading-[1]" : ""}`}>Open daily · 10 AM – 9 PM</span>
         <span className={`font-display italic tracking-tight text-alabaster ${isCompact ? "text-[0.85rem] sm:text-base leading-[1.2]" : "text-base"
           }`}>
           Book an appointment
