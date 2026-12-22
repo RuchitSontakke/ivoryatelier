@@ -98,12 +98,12 @@ export function TestimonialsSlider() {
       <div
         ref={scrollRef}
         onScroll={checkScroll}
-        className="flex gap-6 overflow-x-auto snap-x snap-mandatory py-10 px-5 md:px-[15vw] scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
+        className="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-px-5 md:scroll-px-[15vw] py-10 px-5 md:px-[15vw] scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
       >
         {TESTIMONIALS.map((t, idx) => (
           <article
             key={idx}
-            className="shrink-0 snap-center w-[85vw] sm:w-[60vw] md:w-[45vw] lg:w-[35vw] max-w-lg bg-ivory rounded-[2rem] p-8 md:p-10 lg:p-12 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.3)] flex flex-col"
+            className="shrink-0 snap-start w-[85vw] sm:w-[60vw] md:w-[45vw] lg:w-[35vw] max-w-lg bg-ivory rounded-[2rem] p-8 md:p-10 lg:p-12 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.3)] flex flex-col"
           >
             <div className="flex items-center gap-5 mb-6">
               <div className="h-14 w-14 md:h-16 md:w-16 rounded-full bg-sand/40 overflow-hidden flex items-center justify-center shrink-0 ring-1 ring-espresso/10">
