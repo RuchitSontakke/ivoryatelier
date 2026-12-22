@@ -47,14 +47,36 @@ export default async function ServiceGuide(props: Props) {
     hasMap: MAPS_URL,
     openingHoursSpecification: [OPENING_HOURS_SPEC],
   };
+  // Prices from the page's price list, so Google can show them. "From ₹X" is a starting price.
+  const offers = g.options.flatMap(([name, price]) => {
+    const m = String(price).match(/^(From\s+)?₹\s?([\d,]+)$/);
+    if (!m) return [];
+    const amount = Number(m[2].replace(/,/g, ""));
+    return [{
+      "@type": "Offer",
+      name,
+      priceCurrency: "INR",
+      ...(m[1] ? {} : { price: amount }),
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        priceCurrency: "INR",
+        ...(m[1] ? { minPrice: amount } : { price: amount }),
+      },
+      availability: "https://schema.org/InStock",
+      url: origin + "/services/" + g.slug,
+    }];
+  });
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: g.title,
+    serviceType: g.title,
     description: g.intro,
     url: origin + "/services/" + g.slug,
     image: origin + g.image,
+    areaServed: "Juhu, Mumbai",
     provider,
+    ...(offers.length ? { offers } : {}),
   };
   const faqSchema = g.faqs.length
     ? {

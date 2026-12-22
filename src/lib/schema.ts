@@ -20,5 +20,6 @@ export const salonSchema = {
   openingHoursSpecification: [OPENING_HOURS_SPEC],
   areaServed: ["Juhu", "Vile Parle West", "Andheri West", "Mumbai"],
   currenciesAccepted: "INR",
+  priceRange: "₹₹₹",
   sameAs: [INSTAGRAM_URL, MAPS_URL],
 };
