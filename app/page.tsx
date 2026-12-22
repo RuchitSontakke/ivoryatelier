@@ -20,6 +20,7 @@ import { ServicesCarousel } from "@/components/site/ServicesCarousel";
 import { TestimonialsSlider } from "@/components/site/TestimonialsSlider";
 import { SignatureSlider } from "@/components/site/SignatureSlider";
 import { HeroCarousel } from "@/components/site/HeroCarousel";
+import { YouTubeFacade } from "@/components/site/YouTubeFacade";
 const services = [
   {
     tag: "01",
@@ -119,11 +120,11 @@ export default function Home() {
 
             <dl className="mt-10 md:mt-16 hidden lg:grid max-w-md grid-cols-3 gap-4 md:gap-6 border-t border-espresso/15 pt-6 md:pt-8">
               <div>
-                <dt className="label text-espresso/50">Hours</dt>
+                <dt className="label text-espresso/70">Hours</dt>
                 <dd className="mt-1 md:mt-2 font-display text-lg md:text-xl text-espresso">{HOURS_SHORT}</dd>
               </div>
               <div>
-                <dt className="label text-espresso/50">Address</dt>
+                <dt className="label text-espresso/70">Address</dt>
                 <dd className="mt-1 md:mt-2 font-display text-lg md:text-xl text-espresso">
                   <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="hover:text-brass transition-colors">
                     Juhu
@@ -131,7 +132,7 @@ export default function Home() {
                 </dd>
               </div>
               <div>
-                <dt className="label text-espresso/50">Est.</dt>
+                <dt className="label text-espresso/70">Est.</dt>
                 <dd className="mt-1 md:mt-2 font-display text-lg md:text-xl text-espresso">MMXXVI</dd>
               </div>
             </dl>
@@ -196,19 +197,12 @@ export default function Home() {
             <span className="pointer-events-none absolute right-3 top-3 z-10 h-6 w-6 border-r border-t border-brass/70" />
             <span className="pointer-events-none absolute bottom-3 left-3 z-10 h-6 w-6 border-b border-l border-brass/70" />
             <span className="pointer-events-none absolute bottom-3 right-3 z-10 h-6 w-6 border-b border-r border-brass/70" />
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/ZW_s3BHfisg?rel=0&modestbranding=1&color=white"
-              title="Ivory Atelier - The Film"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              className="absolute inset-0 h-full w-full"
-            />
+            <YouTubeFacade id="ZW_s3BHfisg" title="Ivory Atelier - The Film" />
           </div>
           <figcaption className="mt-4 flex items-center justify-between gap-4">
             <span className="flex items-center gap-3">
               <span className="h-px w-10 bg-brass/40" />
-              <span className="label text-ivory/50 tracking-[0.25em]">Ivory Atelier · Juhu</span>
+              <span className="label text-ivory/65 tracking-[0.25em]">Ivory Atelier · Juhu</span>
             </span>
             <a
               href="https://youtu.be/ZW_s3BHfisg"
@@ -455,7 +449,7 @@ export default function Home() {
 
         <div className="my-20 h-px w-24 bg-espresso/15" />
 
-        <p className="label text-espresso/50 tracking-[0.25em]">The invitation</p>
+        <p className="label text-espresso/70 tracking-[0.25em]">The invitation</p>
         <h2 className="mt-6 font-display text-6xl leading-tight text-espresso sm:text-7xl tracking-tight">
           Take the afternoon.
           <br />
