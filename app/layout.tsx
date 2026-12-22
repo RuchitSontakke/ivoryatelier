@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import { origin } from "./services/guides";
 import type { Metadata } from "next";
 import "../src/styles.css";
@@ -23,20 +24,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Self-hosted fonts (see src/styles.css): preload the three files the first screen uses.
+  for (const f of ["jost-latin-300-normal", "cormorant-garamond-latin-300-normal", "cormorant-garamond-latin-300-italic"]) {
+    preload(`/fonts/${f}.woff2`, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  }
   return (
     <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
-          rel="stylesheet"
-        />
-      </head>
       <body>
         <script
           type="application/ld+json"
