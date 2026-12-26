@@ -8,6 +8,7 @@ import { BookButton } from "../src/components/site/BookButton";
 import { WhatsAppButton } from "../src/components/site/WhatsAppButton";
 import { Suspense } from "react";
 import { Loader } from "../src/components/site/Loader";
+import { AdsTracking } from "../src/components/site/AdsTracking";
 import { salonSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -47,6 +48,7 @@ export default function RootLayout({
           <BookButton />
           <WhatsAppButton />
         </div>
+        <AdsTracking />
       </body>
     </html>
   );

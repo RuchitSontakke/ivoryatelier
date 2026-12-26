@@ -7,7 +7,7 @@ export const metadata = pageMeta(
   "How Ivory Atelier handles your information when you visit our website, book an appointment or contact us.",
 );
 
-const UPDATED = "20 December 2026";
+const UPDATED = "27 December 2026";
 
 const sections: { h: string; body: React.ReactNode }[] = [
   {
@@ -25,13 +25,20 @@ const sections: { h: string; body: React.ReactNode }[] = [
     body: (
       <>
         <p>
-          This website has no sign-up, contact form or advertising cookies, and we do not ask for
-          personal details on the site itself.
+          This website has no sign-up or contact form, and we do not ask for personal details on the
+          site itself.
         </p>
         <p>
           On our service pages, we count how often the call, WhatsApp and booking buttons are tapped,
           and whether the visit came from a Google ad. These counts are stored as daily totals. They
           do not include your name, phone number, IP address or any other detail that identifies you.
+        </p>
+        <p>
+          We use Google Ads measurement to see whether our ads lead people to book, call or message
+          us. If you arrive from one of our Google ads, Google may set a cookie and record that the
+          ad was followed by a tap on one of these buttons. Google also receives technical details
+          such as your IP address and browser type. We have turned off the use of this information
+          for personalised advertising. You can block or delete cookies in your browser settings.
         </p>
         <p>
           Our hosting provider, Netlify, keeps standard technical logs (such as IP address, browser
