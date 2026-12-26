@@ -37,7 +37,7 @@ export default function Book() {
           <ul className="mt-10 space-y-6 border-t border-espresso/15 pt-8">
             {[
               { h: "60 minutes", p: "Complimentary. Coffee included." },
-              { h: "In person", p: "Bandra West, Mumbai." },
+              { h: "In person", p: "JVPD Scheme, Juhu, Mumbai." },
               { h: "Discreet", p: "A private room. What happens here is yours." },
             ].map((x) => (
               <li key={x.h}>
