@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-const BOOKING_URL = "https://dingg.app/booking/ivory-atelier-juhu";
+const BOOKING_URL = "https://dingg.app/booking/ivory-atelier-juhu/services";
 
 export default function NotFound() {
   return (

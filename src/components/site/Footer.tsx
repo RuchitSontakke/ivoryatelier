@@ -54,7 +54,7 @@ export function Footer() {
                 ].map(([href, label]) => (
                   <li key={href}><Link href={href} className="hover:text-brass">{label}</Link></li>
                 ))}
-                <li><a href="https://dingg.app/booking/ivory-atelier-juhu" target="_blank" rel="noopener noreferrer" className="hover:text-brass">Book an appointment</a></li>
+                <li><a href="https://dingg.app/booking/ivory-atelier-juhu/services" target="_blank" rel="noopener noreferrer" className="hover:text-brass">Book an appointment</a></li>
               </ul>
             </div>
           </div>
