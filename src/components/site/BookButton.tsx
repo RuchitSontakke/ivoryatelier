@@ -16,7 +16,7 @@ export function BookButton() {
   return (
     <a
       id="global-book-btn"
-      href="https://dingg.app/booking/ivory-atelier-juhu"
+      href="https://dingg.app/booking/ivory-atelier-juhu/services"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Book an appointment at Ivory Atelier"

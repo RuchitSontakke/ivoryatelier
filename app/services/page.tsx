@@ -448,7 +448,7 @@ function ServiceDrawer({
 
           {/* CTA */}
           <a
-            href="https://dingg.app/booking/ivory-atelier-juhu"
+            href="https://dingg.app/booking/ivory-atelier-juhu/services"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-6 flex items-center justify-between gap-4 bg-espresso text-ivory px-7 py-5 hover:bg-ink transition-colors duration-300 group"
@@ -544,7 +544,7 @@ export default function Services() {
             <p className="mt-3 text-sm font-medium text-espresso/80">{HOURS_LONG} · Ground floor, 10th Road, JVPD Scheme</p>
           </div>
           <div className="flex flex-col gap-3 sm:max-w-md lg:min-w-[270px]">
-            <a href="https://dingg.app/booking/ivory-atelier-juhu" target="_blank" rel="noopener noreferrer"
+            <a href="https://dingg.app/booking/ivory-atelier-juhu/services" target="_blank" rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center bg-espresso text-ivory px-6 py-3 hover:bg-ink transition-colors">
               <span className="font-display text-xl italic">Book an appointment</span>
             </a>
@@ -706,7 +706,7 @@ export default function Services() {
             </p>
           </div>
           <a
-            href="https://dingg.app/booking/ivory-atelier-juhu"
+            href="https://dingg.app/booking/ivory-atelier-juhu/services"
             target="_blank"
             rel="noopener noreferrer"
             className="shrink-0 group inline-flex items-center gap-4 bg-espresso border border-espresso px-8 sm:px-10 py-5 text-ivory hover:bg-ink hover:border-brass/30 hover:text-brass transition-all duration-300"

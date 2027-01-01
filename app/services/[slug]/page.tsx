@@ -127,7 +127,7 @@ export default async function ServiceGuide(props: Props) {
           <div className={isLocalAdPage ? "mt-3 grid gap-3 sm:grid-cols-2" : "mt-7 flex flex-wrap items-center gap-5"}>
             <a
               className={isLocalAdPage ? "inline-flex min-h-12 items-center justify-center rounded-full bg-espresso px-6 py-3 text-white" : "rounded-full bg-espresso px-6 py-3 text-white"}
-              href={g.options.length ? "https://dingg.app/booking/ivory-atelier-juhu" : chat}
+              href={g.options.length ? "https://dingg.app/booking/ivory-atelier-juhu/services" : chat}
               target="_blank"
               rel="noopener noreferrer"
             >

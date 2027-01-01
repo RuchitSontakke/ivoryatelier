@@ -90,7 +90,7 @@ export function Nav() {
             </Link>
           ))}
           <a
-            href="https://dingg.app/booking/ivory-atelier-juhu"
+            href="https://dingg.app/booking/ivory-atelier-juhu/services"
             target="_blank"
             rel="noopener noreferrer"
             className="text-[0.72rem] font-sans font-medium uppercase tracking-[0.26em] rounded-full border border-espresso px-5 py-2.5 text-espresso transition-all hover:border-brass hover:bg-espresso hover:text-alabaster"
@@ -155,7 +155,7 @@ export function Nav() {
 
           {/* Book CTA */}
           <a
-            href="https://dingg.app/booking/ivory-atelier-juhu"
+            href="https://dingg.app/booking/ivory-atelier-juhu/services"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
